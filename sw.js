@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fennec-ia-turbo-v2.0';
+const CACHE_NAME = 'fennec-ia-turbo-v3.1';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -28,9 +28,10 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
 
-  // Ne jamais mettre en cache les appels API IA externes
+  // Exclusion stricte : API IA directes, Cloudflare Worker Proxy & Webhooks n8n
   if (
     url.hostname.includes('googleapis.com') ||
+    url.hostname.includes('workers.dev') ||
     url.hostname.includes('openrouter.ai') ||
     url.hostname.includes('groq.com') ||
     url.hostname.includes('sslip.io') ||
@@ -39,13 +40,14 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Avatars, icônes, polices : Cache-First instantané + revalidation silencieuse
+  // Assets visuels & polices Cairo / Jakarta : Cache-First instantané + revalidation silencieuse
   if (
     url.pathname.endsWith('.jpg') ||
     url.pathname.endsWith('.png') ||
     url.pathname.endsWith('.svg') ||
     url.pathname.endsWith('.woff2') ||
-    url.hostname.includes('fonts.gstatic.com')
+    url.hostname.includes('fonts.gstatic.com') ||
+    url.hostname.includes('fonts.googleapis.com')
   ) {
     event.respondWith(
       caches.open(CACHE_NAME).then(async (cache) => {
@@ -60,7 +62,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Navigation HTML : Stale-While-Revalidate (ouverture instantanée sur mobile Algérie)
+  // Navigation HTML & PWA (Candy DZ + Quiz jouables 100% hors-ligne sur mobile DZ)
   event.respondWith(
     caches.open(CACHE_NAME).then(async (cache) => {
       const cached = await cache.match(req);
