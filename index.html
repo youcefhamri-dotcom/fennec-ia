@@ -4,17 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#070D0A" />
-  <title>Fennec IA DZ v6.0 — الذكاء الاصطناعي الجزائري & Poki Arcade DZ 3D</title>
+  <title>Fennec IA DZ v8.0 — الذكاء الاصطناعي الجزائري & Arcade Open-Source</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" href="./icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800;900&family=Cinzel+Decorative:wght@700;900&display=swap" rel="stylesheet" />
-  <script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=KnzWR6LL7Q0KD_Mi9su_EV_ASCxoqf7rUwxSbq9u2pHeIWZmbTMXP3cilwl2qneqO8n4CkoxomBNHUVEL_Gj-jDkJmpkI_5y2h2zAFrCCNVWhJ7Y65wP35zL63c_drv9cY-pXOs68csWp7DnhhSx3ZM1j2v0r0n-GzpYBWdeZqs4Qoj2R3fn-DoBYXHCP_zC9mWpsCYf0qDOSYPqvbzR4kEhtlvtY7FHws-cOw3JerTG28xmS-DVtVdJ21dsWpKNlgX6CNdq581VJUSPVRaPeUzzYSMi3kVDRuCI3Hu7y1U7eDX32Kcw2SjJJhYJfl3e" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://me.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBME56Rm1NMlZsTURBek1UbGlZelkwTURBd05qWXhZMlZpTkRjMU9EbGpZVEF5TWpjNFpXSXhNVEF3TkRSa01XRVNDeElIRU4tM2tvbkhIeGdCJmZpbGVuYW1lPWluZGV4LXY2LjAuaHRtbCZvcGk9MTAzMTM1MDUw"/><style>
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+  <script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=q7CGR36qRJZUyl8SGtA_3U4u32AcWUBUyWH-3POpqx-UjQYIIkkwpryy_bMmh2Z80QOH-4lZHYPTqcrAbM7vNfWZgSpI9wIhE_uFEVfRVI7NxW_26qPVMlMuNPqcXtFhyOrf3GUZ8FlTe5ks9WftHg4PxSVKIfut6ML5pN5AMJrJ3S6hM3PsMUYM9o3bh6QizDMPug-615h8HaA2_n8h2Q5kvfrokfmlojzLusbZGCfHTVh1qHb3FMMC7k4WnSggFiDCIvBUkn5Fq1sHtQOOFx8nZXvFBs93NM9wME0ZfRV31InNKKywk5GeA__qX89t" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://me.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBd1lUUTJaREV3TURGak1USXhPVFV4TURBd05qWXhZMlZtWXprME1ERm1aakF5TWpkaU9ERTNZemt5TjJOa09UUVNDeElIRU4tM2tvbkhIeGdCJmZpbGVuYW1lPWluZGV4LXY4LjAuaHRtbCZvcGk9MTAzMTM1MDUw"/><script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <style>
     :root {
       --bg: #080E0B;
-      --glass: rgba(10, 22, 17, 0.72);
-      --glass-strong: rgba(7, 16, 12, 0.86);
+      --glass: rgba(10, 22, 17, 0.74);
+      --glass-strong: rgba(7, 16, 12, 0.88);
       --border: rgba(234, 179, 8, 0.44);
       --border-emerald: rgba(16, 185, 129, 0.42);
       --emerald: #059669;
@@ -33,7 +35,7 @@
       font-family: 'Cairo', 'Amiri', serif;
       background-color: var(--bg);
       background-image:
-        linear-gradient(180deg, rgba(6, 14, 10, 0.30) 0%, rgba(7, 14, 11, 0.62) 55%, rgba(6, 11, 9, 0.88) 100%),
+        linear-gradient(180deg, rgba(6, 14, 10, 0.28) 0%, rgba(7, 14, 11, 0.62) 55%, rgba(6, 11, 9, 0.90) 100%),
         url('./bg-fennec-dz.jpg'),
         url('./bg-fennec-dz.jpeg'),
         url('./bg-fennec-dz.png');
@@ -51,7 +53,7 @@
       position: sticky; top: 0; z-index: 50;
       display: flex; align-items: center; justify-content: space-between;
       padding: 11px 20px;
-      background: rgba(5, 14, 10, 0.74);
+      background: rgba(5, 14, 10, 0.76);
       backdrop-filter: blur(18px);
       border-bottom: 2px solid transparent;
       border-image: linear-gradient(90deg, var(--emerald), var(--gold-bright), var(--crimson)) 1;
@@ -71,14 +73,13 @@
     .brand span { font-size: 0.72rem; color: var(--emerald-bright); display: block; font-weight: 700; }
     .header-actions { display: flex; gap: 8px; }
     .btn-glass {
-      background: rgba(10, 28, 21, 0.78); border: 1px solid var(--border-emerald);
+      background: rgba(10, 28, 21, 0.82); border: 1px solid var(--border-emerald);
       color: var(--text); padding: 8px 13px; border-radius: 12px; cursor: pointer;
       font-size: 0.8rem; font-weight: 700; font-family: inherit;
       backdrop-filter: blur(10px); transition: all 0.2s;
     }
     .btn-glass:hover { border-color: var(--gold-bright); transform: translateY(-1px); }
 
-    /* Royal Slogan */
     .slogan-bar { text-align: center; padding: 8px 14px 2px; }
     .slogan-text {
       display: inline-flex; align-items: center; gap: 10px;
@@ -91,7 +92,6 @@
     .slogan-text .s-green { color: var(--emerald-bright); }
     .slogan-text .s-red { color: var(--crimson-bright); }
 
-    /* Tabs */
     .nav-wrap { display: flex; justify-content: center; padding: 10px 14px 4px; }
     .nav-tabs {
       display: flex; gap: 7px; padding: 6px; overflow-x: auto; max-width: 100%;
@@ -111,7 +111,7 @@
 
     main {
       flex: 1; display: flex; flex-direction: column;
-      max-width: 1020px; width: 100%; margin: 0 auto; padding: 12px 14px 26px;
+      max-width: 1080px; width: 100%; margin: 0 auto; padding: 12px 14px 26px;
     }
     .view { display: none; flex-direction: column; flex: 1; gap: 14px; animation: fadeIn 0.25s ease; }
     .view.active { display: flex; }
@@ -188,50 +188,35 @@
     .dz-card h3 { font-size: 0.98rem; font-weight: 900; color: var(--gold-bright); }
     .dz-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.5; }
 
-    /* ===== POKI-STYLE ARCADE HUB ===== */
-    .poki-hub {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 14px;
-    }
+    /* POKI-STYLE ARCADE HUB (6 JEUX NATIFS + 3D) */
+    .poki-hub { display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 14px; }
     .poki-tile {
       position: relative; border-radius: 24px; overflow: hidden; cursor: pointer;
-      min-height: 195px; padding: 18px;
+      min-height: 192px; padding: 18px;
       display: flex; flex-direction: column; justify-content: flex-end; gap: 6px;
-      border: 2px solid rgba(253, 224, 71, 0.35);
+      border: 2px solid rgba(253, 224, 71, 0.38);
       box-shadow: 0 14px 32px rgba(0,0,0,0.55);
-      transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.2s, box-shadow 0.2s;
+      transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.2s;
     }
-    .poki-tile:hover {
-      transform: translateY(-6px) scale(1.02);
-      border-color: var(--gold-bright);
-      box-shadow: 0 20px 42px rgba(200, 30, 58, 0.35);
-    }
-    .poki-tile.tile-drift {
-      background: radial-gradient(circle at 80% 20%, rgba(244,63,94,0.45), transparent 50%),
-                  linear-gradient(135deg, #0F172A 0%, #1E293B 45%, #7C2D12 100%);
-    }
-    .poki-tile.tile-map {
-      background: radial-gradient(circle at 20% 20%, rgba(16,185,129,0.5), transparent 50%),
-                  linear-gradient(135deg, #064E3B 0%, #0F2922 55%, #1E1B4B 100%);
-    }
-    .poki-tile.tile-candy {
-      background: radial-gradient(circle at 80% 20%, rgba(236,72,153,0.5), transparent 50%),
-                  linear-gradient(135deg, #4C1D95 0%, #831843 55%, #B45309 100%);
-    }
+    .poki-tile:hover { transform: translateY(-6px) scale(1.02); border-color: var(--gold-bright); }
+    .t-mario { background: radial-gradient(circle at 80% 20%, rgba(239,68,68,0.55), transparent 55%), linear-gradient(135deg, #1E3A8A, #065F46, #B45309); }
+    .t-bird { background: radial-gradient(circle at 25% 20%, rgba(56,189,248,0.55), transparent 55%), linear-gradient(135deg, #0369A1, #0F766E, #1E293B); }
+    .t-asteroids { background: radial-gradient(circle at 80% 20%, rgba(52,211,153,0.45), transparent 55%), linear-gradient(135deg, #020617, #0F172A, #1E1B4B); }
+    .t-chess { background: radial-gradient(circle at 20% 20%, rgba(253,224,71,0.45), transparent 55%), linear-gradient(135deg, #1C1917, #451A03, #064E3B); }
+    .t-map { background: radial-gradient(circle at 20% 20%, rgba(16,185,129,0.55), transparent 55%), linear-gradient(135deg, #064E3B, #0F172A); }
+    .t-candy { background: radial-gradient(circle at 80% 20%, rgba(236,72,153,0.55), transparent 55%), linear-gradient(135deg, #4C1D95, #9D174D, #B45309); }
+
     .poki-badge {
       position: absolute; top: 14px; left: 14px;
-      padding: 4px 11px; border-radius: 999px; font-size: 0.72rem; font-weight: 900;
+      padding: 4px 11px; border-radius: 999px; font-size: 0.7rem; font-weight: 900;
       background: linear-gradient(135deg, var(--crimson), var(--gold)); color: #FFF;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
     }
-    .poki-emoji { font-size: 2.8rem; filter: drop-shadow(0 6px 14px rgba(0,0,0,0.5)); }
-    .poki-tile h3 { font-size: 1.15rem; font-weight: 900; color: #FFF; }
-    .poki-tile p { font-size: 0.82rem; color: #E2E8F0; line-height: 1.4; }
+    .poki-emoji { font-size: 2.5rem; }
+    .poki-tile h3 { font-size: 1.06rem; font-weight: 900; color: #FFF; }
+    .poki-tile p { font-size: 0.79rem; color: #E2E8F0; line-height: 1.4; }
     .poki-play-btn {
-      margin-top: 6px; align-self: flex-start;
-      padding: 6px 16px; border-radius: 999px; font-size: 0.8rem; font-weight: 900;
-      background: #FFFFFF; color: #090D0B;
+      margin-top: 4px; align-self: flex-start; padding: 5px 15px; border-radius: 999px;
+      font-size: 0.78rem; font-weight: 900; background: #FFF; color: #090D0B;
     }
 
     /* ACTIVE GAME STAGE */
@@ -246,49 +231,66 @@
       width: 100%; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px;
       padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.12);
     }
-
-    /* 3D ALGER DRIFT CANVAS */
-    #driftCanvas {
-      width: 100%; max-width: 680px; height: auto; aspect-ratio: 16 / 10;
+    .game-canvas {
+      width: 100%; max-width: 720px; height: auto; aspect-ratio: 16 / 10;
       border-radius: 18px; border: 2px solid var(--gold-bright);
-      background: #07131E; box-shadow: 0 16px 40px rgba(0,0,0,0.7);
-      touch-action: none;
+      background: #04090E; box-shadow: 0 16px 40px rgba(0,0,0,0.75);
+      touch-action: none; display: block;
     }
-    .drift-controls { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-    .drift-pad {
-      padding: 12px 24px; border-radius: 16px; font-size: 1.05rem; font-weight: 900;
-      background: rgba(16, 185, 129, 0.2); border: 2px solid var(--emerald-bright); color: #FFF; cursor: pointer;
-      user-select: none;
+    .touch-pad-row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+    .touch-btn {
+      padding: 11px 20px; border-radius: 14px; font-size: 0.96rem; font-weight: 900;
+      background: rgba(16, 185, 129, 0.22); border: 2px solid var(--emerald-bright);
+      color: #FFF; cursor: pointer; user-select: none; font-family: inherit;
     }
-    .drift-pad.nitro { background: rgba(200, 30, 58, 0.28); border-color: var(--crimson-bright); }
+    .touch-btn.fire { background: rgba(200, 30, 58, 0.3); border-color: var(--crimson-bright); }
 
-    /* 3D ALGERIA MAP EXPLORER */
-    .map-3d-wrap {
-      perspective: 900px; width: 100%; max-width: 580px; padding: 10px 0;
+    /* 3D HARTWIG CHESS SET (CSS 3D PERSPECTIVE BOARD) */
+    .chess-3d-scene {
+      perspective: 950px; width: 100%; max-width: 440px; padding: 14px 0;
+      display: flex; justify-content: center;
     }
-    .map-3d-board {
-      position: relative; width: 100%; aspect-ratio: 4 / 3;
-      background: radial-gradient(circle at 50% 35%, #114232 0%, #092119 55%, #071216 100%);
-      border-radius: 24px; border: 2px solid var(--gold-bright);
-      transform: rotateX(24deg); transform-style: preserve-3d;
-      box-shadow: 0 28px 50px rgba(0,0,0,0.75), inset 0 0 40px rgba(16,185,129,0.28);
-      overflow: hidden;
+    .chess-3d-board {
+      display: grid; grid-template-columns: repeat(8, 1fr);
+      width: 100%; aspect-ratio: 1;
+      border: 4px solid var(--gold-bright); border-radius: 14px;
+      transform: rotateX(28deg) rotateZ(0deg);
+      transform-style: preserve-3d;
+      transition: transform 0.3s ease;
+      box-shadow: 0 26px 45px rgba(0,0,0,0.8), 0 8px 0 #78350F;
     }
-    .map-pin {
-      position: absolute; transform: translate(-50%, -50%) translateZ(20px);
-      background: linear-gradient(135deg, var(--crimson), var(--gold));
-      color: #FFF; border: 2px solid #FFF; border-radius: 999px;
-      padding: 4px 10px; font-size: 0.72rem; font-weight: 900; cursor: pointer;
-      box-shadow: 0 8px 18px rgba(0,0,0,0.6); transition: transform 0.2s;
-      white-space: nowrap;
+    .sq {
+      display: grid; place-items: center; cursor: pointer; user-select: none;
+      font-size: clamp(1.35rem, 4.5vw, 2rem); position: relative;
     }
-    .map-pin:hover { transform: translate(-50%, -65%) scale(1.18); background: var(--emerald); }
-    .wilaya-card {
-      width: 100%; max-width: 580px; background: rgba(10, 26, 20, 0.9);
-      border: 1px solid var(--border); border-radius: 18px; padding: 14px; text-align: center;
+    .sq.light { background: #FEF3C7; }
+    .sq.dark { background: #065F46; }
+    .sq.sel { box-shadow: inset 0 0 0 4px #F43F5E; }
+    .sq.hint::after {
+      content: ''; width: 32%; height: 32%; border-radius: 50%;
+      background: rgba(244, 63, 94, 0.78);
     }
+    .piece-3d {
+      transform: translateZ(10px);
+      filter: drop-shadow(0 5px 4px rgba(0,0,0,0.65));
+      transition: transform 0.15s;
+    }
+    .piece-w { color: #FFFFFF; text-shadow: 0 1px 3px #000, 0 0 2px #000; }
+    .piece-b { color: #111827; text-shadow: 0 1px 2px rgba(253,224,71,0.7); }
 
-    /* CANDY DZ SAGA GRID */
+    /* REAL 3D MAP */
+    #realMap3D {
+      width: 100%; height: 440px; border-radius: 20px;
+      border: 2px solid var(--gold-bright); overflow: hidden;
+    }
+    .city-pills { display: flex; flex-wrap: wrap; gap: 7px; justify-content: center; width: 100%; }
+
+    /* CANDY DZ SAGA */
+    .star-track {
+      width: 100%; max-width: 420px; height: 14px; background: rgba(0,0,0,0.5);
+      border-radius: 999px; border: 1px solid rgba(255,255,255,0.16); overflow: hidden;
+    }
+    .star-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #10B981, #E11D48, #F59E0B); transition: width 0.3s ease; }
     .board-frame {
       position: relative; padding: 10px; border-radius: 22px;
       background: linear-gradient(145deg, #152E24, #1C0D12);
@@ -299,7 +301,11 @@
       border-radius: 11px; background: rgba(255,255,255,0.06);
       display: grid; place-items: center; cursor: pointer; user-select: none; transition: transform 0.14s;
     }
-    .candy-cell.selected { transform: scale(1.14); box-shadow: 0 0 0 3px #FCD34D; }
+    .candy-cell.selected { transform: scale(1.14); box-shadow: 0 0 0 3px #FCD34D; z-index: 4; }
+    .candy-cell.pop { animation: popOut 0.24s ease forwards; }
+    @keyframes popOut { 0% { transform: scale(1.15); } 100% { transform: scale(0); opacity: 0; } }
+    .candy-cell.drop { animation: dropIn 0.24s ease; }
+    @keyframes dropIn { from { transform: translateY(-24px); opacity: 0.4; } to { transform: translateY(0); opacity: 1; } }
     .gem {
       width: 86%; height: 86%; border-radius: 11px; display: grid; place-items: center;
       font-size: clamp(1rem, 3.8vw, 1.45rem);
@@ -311,13 +317,20 @@
     .g-3 { background: linear-gradient(145deg, #3B82F6, #1D4ED8); border-radius: 50%; }
     .g-4 { background: linear-gradient(145deg, #A855F7, #6D28D9); }
     .g-5 { background: linear-gradient(145deg, #EC4899, #BE185D); }
+    .gem.special-h { background-image: repeating-linear-gradient(0deg, rgba(255,255,255,0.42) 0 4px, transparent 4px 9px); box-shadow: 0 0 12px #FCD34D; }
+    .gem.special-bomb { background: radial-gradient(circle, #FCD34D, #EF4444, #1E1B4B) !important; border-radius: 50% !important; }
+    .combo-banner {
+      position: absolute; top: 45%; left: 50%; transform: translate(-50%, -50%) scale(0.5);
+      pointer-events: none; z-index: 25; opacity: 0; font-size: 1.5rem; font-weight: 900; color: #FCD34D;
+      text-shadow: 0 4px 14px #000; transition: all 0.3s; white-space: nowrap;
+    }
+    .combo-banner.show { opacity: 1; transform: translate(-50%, -65%) scale(1.15); }
 
     .wa-btn {
       background: linear-gradient(135deg, #25D366, #128C7E); color: #FFF; border: none;
       padding: 8px 15px; border-radius: 12px; font-weight: 800; font-size: 0.82rem; cursor: pointer; font-family: inherit;
     }
 
-    /* Modal */
     .modal-backdrop {
       position: fixed; inset: 0; background: rgba(0,0,0,0.8); backdrop-filter: blur(8px);
       display: none; place-items: center; padding: 16px; z-index: 100;
@@ -327,7 +340,7 @@
       background: #081C15; border: 1px solid var(--border); border-radius: 22px;
       padding: 20px; width: 100%; max-width: 470px; display: flex; flex-direction: column; gap: 10px;
     }
-    .modal input, .modal textarea, .modal select {
+    .modal input, .modal textarea {
       width: 100%; padding: 10px 12px; border-radius: 11px; background: #04100B;
       border: 1px solid var(--border-emerald); color: var(--text); font-family: inherit;
     }
@@ -339,12 +352,11 @@
   <div class="brand">
     <div class="brand-logo">🦊</div>
     <div>
-      <h1>Fennec IA DZ <small style="font-size:0.75rem; color:var(--gold-bright)">v6.0</small></h1>
-      <span id="quotaBadge">Live Darija • Algérie 360° • Poki Arcade DZ 3D</span>
+      <h1>Fennec IA DZ <small style="font-size:0.75rem; color:var(--gold-bright)">v8.0</small></h1>
+      <span id="quotaBadge">Live Darija • Carte 3D Algérie • Arcade Open-Source</span>
     </div>
   </div>
   <div class="header-actions">
-    <button class="btn-glass" id="installBtn" style="display:none;" onclick="installPWA()">📲 تثبيت</button>
     <button class="btn-glass" onclick="openSettings()">⚙️ الإعدادات</button>
   </div>
 </header>
@@ -357,7 +369,7 @@
   <nav class="nav-tabs" dir="ltr">
     <button class="tab-btn active" id="tabBtnLive" onclick="switchTab('live', this)">🎙️ Live Vocal DZ</button>
     <button class="tab-btn" onclick="switchTab('dz', this)">🇩🇿 Algérie & Foot</button>
-    <button class="tab-btn" onclick="switchTab('arcade', this)">🎮 Arcade Poki DZ 3D</button>
+    <button class="tab-btn" onclick="switchTab('arcade', this)">🎮 Arcade Open-Source DZ</button>
     <button class="tab-btn" onclick="switchTab('quiz', this)">🏆 Défi الثقافة DZ</button>
   </nav>
 </div>
@@ -384,8 +396,8 @@
 
     <div class="chat-feed" id="chatFeed">
       <div class="msg bot">
-        <div class="meta">🦊 Fennec IA v6.0 • دارجة جزائرية</div>
-        مرحبا خويا / ختي! جرب قاعة الألعاب الجديدة **Arcade Poki DZ 3D** (سباق طريق الصابلات 3D، خريطة الجزائر 3D، و Candy DZ Saga) ولا هدر معايا ديريكت بالدارجة!
+        <div class="meta">🦊 Fennec IA v8.0 • دارجة جزائرية</div>
+        مرحبا خويا / ختي! ألعابك المفتوحة المصدر راهي مدمجة مباشرة في **Arcade Open-Source DZ** (Super Fennec Mario, Clumsy Fennec Bird, Sahara Asteroids, شطرنج 3D Zellige، خريطة الجزائر 3D و Candy DZ Saga)!
       </div>
     </div>
 
@@ -413,98 +425,149 @@
     </div>
   </section>
 
-  <!-- TAB 3: POKI-STYLE ARCADE HUB DZ 3D -->
+  <!-- TAB 3: POKI-STYLE ARCADE OPEN-SOURCE HUB -->
   <section id="tab-arcade" class="view">
-    <!-- Hub Grid (Poki Style) -->
     <div id="pokiHub" class="poki-hub">
-      <div class="poki-tile tile-drift" onclick="openGame('drift')">
-        <span class="poki-badge">🔥 3D NEW</span>
-        <div class="poki-emoji">🏎️</div>
-        <h3>Alger Drift 3D — طريق الصابلات</h3>
-        <p>سباق سيارات 3D على طريق الجزائر العاصمة، مقام الشهيد وخليج الجزائر مع النيترو وتفادي السيارات!</p>
+      <div class="poki-tile t-mario" onclick="openGame('mario')">
+        <span class="poki-badge">🍄 OPEN-SOURCE</span>
+        <div class="poki-emoji">🦊</div>
+        <h3>Super Fennec (Infinite Mario HTML5)</h3>
+        <p>مغامرة منصات كلاسيكية مستوحاة من mariohtml5: اقفز، اجمع القطع الذهبية وتجاوز العقبات!</p>
         <span class="poki-play-btn">▶ إلعب الآن</span>
       </div>
 
-      <div class="poki-tile tile-map" onclick="openGame('map3d')">
-        <span class="poki-badge">🗺️ 3D MAP</span>
-        <div class="poki-emoji">🇩🇿</div>
-        <h3>خريطة الجزائر 3D — تحدي الولايات</h3>
-        <p>استكشف ولايات الجزائر ومعالمها على خريطة 3D تفاعلية (الجزائر، وهران، قسنطينة، بجاية، غرداية، تمنراست).</p>
-        <span class="poki-play-btn">▶ استكشف الآن</span>
+      <div class="poki-tile t-bird" onclick="openGame('bird')">
+        <span class="poki-badge">🐦 OPEN-SOURCE</span>
+        <div class="poki-emoji">🦅</div>
+        <h3>Clumsy Fennec Bird (Flappy HTML5)</h3>
+        <p>مستوحاة من clumsy-bird: طير فوق سماء الجزائر وتفادى الأعمدة الخضراء والذهبية!</p>
+        <span class="poki-play-btn">▶ إلعب الآن</span>
       </div>
 
-      <div class="poki-tile tile-candy" onclick="openGame('candy')">
-        <span class="poki-badge">🍬 SAGA</span>
-        <div class="poki-emoji">🦊</div>
+      <div class="poki-tile t-asteroids" onclick="openGame('asteroids')">
+        <span class="poki-badge">☄️ OPEN-SOURCE</span>
+        <div class="poki-emoji">🚀</div>
+        <h3>Sahara Asteroids (HTML5 Vector)</h3>
+        <p>مستوحاة من HTML5-Asteroids: مركبة فضائية بفيزياء حقيقية وليزر لتفجير النيازك!</p>
+        <span class="poki-play-btn">▶ إلعب الآن</span>
+      </div>
+
+      <div class="poki-tile t-chess" onclick="openGame('chess')">
+        <span class="poki-badge">♟️ 3D HARTWIG</span>
+        <div class="poki-emoji">👑</div>
+        <h3>شطرنج 3D Zellige (Hartwig 3D)</h3>
+        <p>مستوحاة من 3D-Hartwig-chess-set: رقعة شطرنج ثلاثية الأبعاد مع ذكاء اصطناعي وتدوير 3D!</p>
+        <span class="poki-play-btn">▶ إلعب الآن</span>
+      </div>
+
+      <div class="poki-tile t-map" onclick="openGame('map3d')">
+        <span class="poki-badge">🗺️ VRAIE 3D</span>
+        <div class="poki-emoji">🇩🇿</div>
+        <h3>خريطة الجزائر وشوارع العاصمة 3D</h3>
+        <p>استكشف شوارع الجزائر، الصابلات، وهران، قسنطينة وتمنراست بتقنية MapLibre 3D الحقيقية!</p>
+        <span class="poki-play-btn">▶ استكشف 3D</span>
+      </div>
+
+      <div class="poki-tile t-candy" onclick="openGame('candy')">
+        <span class="poki-badge">🍬 SAGA PRO</span>
+        <div class="poki-emoji">🍓</div>
         <h3>Candy DZ Saga</h3>
-        <p>لعبة تطابق 3 بنكهة جزائرية: اجمع النقاط وتحدى صحابك على WhatsApp!</p>
+        <p>لعبة تطابق 3 بنكهة جزائرية مع الكومبوهات والقنابل الملونة وتحدي WhatsApp!</p>
         <span class="poki-play-btn">▶ إلعب الآن</span>
       </div>
     </div>
 
-    <!-- GAME 1: ALGER DRIFT 3D -->
-    <div id="stage-drift" class="game-stage">
+    <!-- GAME 1: SUPER FENNEC (INFINITE MARIO HTML5 PORT) -->
+    <div id="stage-mario" class="game-stage">
       <div class="stage-bar">
         <button class="btn-glass" onclick="closeGames()">⬅ رجوع لقاعة الألعاب</button>
-        <b style="color:var(--gold-bright);">🏎️ Alger Drift 3D — طريق الصابلات | المسافة: <span id="driftScore">0</span>m | السرعة: <span id="driftSpeed">120</span> km/h</b>
-        <button class="btn-glass" onclick="startDriftGame()">🔄 إعادة</button>
+        <b style="color:var(--gold-bright);">🍄 Super Fennec | القطع الذهبية: <span id="marioCoins">0</span> | المسافة: <span id="marioDist">0</span>m</b>
+        <button class="btn-glass" onclick="startMarioGame()">🔄 إعادة</button>
       </div>
-      <canvas id="driftCanvas" width="680" height="425"></canvas>
-      <div class="drift-controls" dir="ltr">
-        <button class="drift-pad" onpointerdown="driftInput.left=true" onpointerup="driftInput.left=false" onpointerleave="driftInput.left=false">⬅ يسار</button>
-        <button class="drift-pad nitro" onpointerdown="driftInput.nitro=true" onpointerup="driftInput.nitro=false" onpointerleave="driftInput.nitro=false">🔥 NITRO DZ</button>
-        <button class="drift-pad" onpointerdown="driftInput.right=true" onpointerup="driftInput.right=false" onpointerleave="driftInput.right=false">يمين ➡</button>
+      <canvas id="marioCanvas" class="game-canvas" width="720" height="450"></canvas>
+      <div class="touch-pad-row" dir="ltr">
+        <button class="touch-btn" onpointerdown="marioKeys.left=true" onpointerup="marioKeys.left=false" onpointerleave="marioKeys.left=false">⬅ يسار</button>
+        <button class="touch-btn fire" onpointerdown="marioJump()">⬆ قفز (Space)</button>
+        <button class="touch-btn" onpointerdown="marioKeys.right=true" onpointerup="marioKeys.right=false" onpointerleave="marioKeys.right=false">يمين ➡</button>
       </div>
-      <p style="font-size:0.78rem; color:var(--muted);">استعمل أسهم الكلافيي (⬅ ➡ و Space للنيترو) أو الأزرار على الهاتف</p>
     </div>
 
-    <!-- GAME 2: CARTOGRAPHIE ALGERIE 3D -->
+    <!-- GAME 2: CLUMSY FENNEC BIRD (CLUMSY-BIRD PORT) -->
+    <div id="stage-bird" class="game-stage">
+      <div class="stage-bar">
+        <button class="btn-glass" onclick="closeGames()">⬅ رجوع لقاعة الألعاب</button>
+        <b style="color:var(--gold-bright);">🦅 Clumsy Fennec Bird | النقاط: <span id="birdScore">0</span> | أحسن رقم: <span id="birdBest">0</span></b>
+        <button class="btn-glass" onclick="startBirdGame()">🔄 إعادة</button>
+      </div>
+      <canvas id="birdCanvas" class="game-canvas" width="720" height="450" onpointerdown="birdFlap()"></canvas>
+      <button class="touch-btn fire" onclick="birdFlap()">🪽 طير (اضغط على الشاشة أو Space)</button>
+    </div>
+
+    <!-- GAME 3: SAHARA ASTEROIDS (HTML5-ASTEROIDS PORT) -->
+    <div id="stage-asteroids" class="game-stage">
+      <div class="stage-bar">
+        <button class="btn-glass" onclick="closeGames()">⬅ رجوع لقاعة الألعاب</button>
+        <b style="color:var(--gold-bright);">☄️ Sahara Asteroids | النقاط: <span id="astScore">0</span> | الأرواح: <span id="astLives">3</span></b>
+        <button class="btn-glass" onclick="startAsteroidsGame()">🔄 إعادة</button>
+      </div>
+      <canvas id="astCanvas" class="game-canvas" width="720" height="450"></canvas>
+      <div class="touch-pad-row" dir="ltr">
+        <button class="touch-btn" onpointerdown="astKeys.left=true" onpointerup="astKeys.left=false" onpointerleave="astKeys.left=false">↺ يسار</button>
+        <button class="touch-btn" onpointerdown="astKeys.right=true" onpointerup="astKeys.right=false" onpointerleave="astKeys.right=false">يمين ↻</button>
+        <button class="touch-btn" onpointerdown="astKeys.thrust=true" onpointerup="astKeys.thrust=false" onpointerleave="astKeys.thrust=false">🔥 دفع</button>
+        <button class="touch-btn fire" onpointerdown="astShoot()">💥 ليزر (Space)</button>
+      </div>
+    </div>
+
+    <!-- GAME 4: 3D HARTWIG CHESS SET (ZELLIGE EDITION) -->
+    <div id="stage-chess" class="game-stage">
+      <div class="stage-bar">
+        <button class="btn-glass" onclick="closeGames()">⬅ رجوع لقاعة الألعاب</button>
+        <b id="chessStatus" style="color:var(--gold-bright);">♟️ شطرنج 3D Zellige — دورك (الأبيض)</b>
+        <div style="display:flex; gap:6px;">
+          <button class="btn-glass" onclick="toggleChessTilt()">📐 زاوية 3D</button>
+          <button class="btn-glass" onclick="initChess3D()">🔄 طرح جديد</button>
+        </div>
+      </div>
+      <div class="chess-3d-scene">
+        <div class="chess-3d-board" id="chessBoard3D"></div>
+      </div>
+    </div>
+
+    <!-- GAME 5: REAL 3D MAP OF ALGERIA -->
     <div id="stage-map3d" class="game-stage">
       <div class="stage-bar">
         <button class="btn-glass" onclick="closeGames()">⬅ رجوع لقاعة الألعاب</button>
-        <b style="color:var(--gold-bright);">🗺️ خريطة الجزائر 3D التفاعلية</b>
-        <button class="btn-glass" onclick="askPreset('اعطيني معلومات سياحية وتاريخية شيقة على ولاية ' + currentWilayaName + ' بالدارجة')">🎙️ اسأل Fennec عليها</button>
+        <b style="color:var(--gold-bright);">🗺️ خريطة الجزائر وشوارع العاصمة 3D</b>
+        <button class="btn-glass" onclick="askPreset('اعطيني معلومات سياحية وتاريخية شيقة على ' + activeCityLabel + ' بالدارجة')">🎙️ اسأل Fennec عليها</button>
       </div>
-
-      <div class="map-3d-wrap">
-        <div class="map-3d-board">
-          <!-- Stylized Algeria Silhouette SVG -->
-          <svg viewBox="0 0 400 300" style="width:100%; height:100%; opacity:0.88;">
-            <defs>
-              <linearGradient id="dzGrad" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#10B981" stop-opacity="0.55"/>
-                <stop offset="50%" stop-color="#D97706" stop-opacity="0.45"/>
-                <stop offset="100%" stop-color="#C81E3A" stop-opacity="0.45"/>
-              </linearGradient>
-            </defs>
-            <path d="M95,48 L155,34 L225,32 L285,38 L312,56 L304,98 L338,158 L322,226 L262,268 L188,244 L132,198 L72,158 L62,102 Z"
-                  fill="url(#dzGrad)" stroke="#FDE047" stroke-width="2.5"/>
-          </svg>
-
-          <!-- Interactive 3D Wilaya Pins -->
-          <button class="map-pin" style="top:14%; left:52%;" onclick="selectWilaya3D('16 - الجزائر العاصمة', 'مقام الشهيد، القصبة العريقة، جامع الجزائر الأعظم وخليج الصابلات الساحر.')">📍 16 الجزائر</button>
-          <button class="map-pin" style="top:20%; left:29%;" onclick="selectWilaya3D('31 - وهران الباهية', 'قلعة سانتا كروز، الكورنيش الوهراني، ساحة أول نوفمبر وأجواء الراي.')">📍 31 وهران</button>
-          <button class="map-pin" style="top:16%; left:68%;" onclick="selectWilaya3D('25 - قسنطينة', 'مدينة الجسور المعلقة، جسر سيدي مسيد، قصر أحمد باي والمالوف الأصيل.')">📍 25 قسنطينة</button>
-          <button class="map-pin" style="top:15%; left:59%;" onclick="selectWilaya3D('06 - بجاية', 'قمة قورايا، كاب كاربون، شواطئ تيشي وتاريخ الحماديين.')">📍 06 بجاية</button>
-          <button class="map-pin" style="top:42%; left:50%;" onclick="selectWilaya3D('47 - غرداية', 'وادي ميزاب المصنف في التراث العالمي لليونسكو، الهندسة المعمارية الصحراوية والزربية.')">📍 47 غرداية</button>
-          <button class="map-pin" style="top:76%; left:62%;" onclick="selectWilaya3D('11 - تمنراست', 'جبال الهقار، قمة الأسكرام وأجمل شروق وغروب شمس في العالم.')">📍 11 تمنراست</button>
-        </div>
+      <div class="city-pills">
+        <button class="btn-glass" onclick="flyToDZ(3.0588, 36.7538, 14.5, 'الجزائر العاصمة ومقام الشهيد')">📍 الجزائر العاصمة</button>
+        <button class="btn-glass" onclick="flyToDZ(3.1120, 36.7370, 15.2, 'طريق الصابلات وجامع الجزائر')">🌊 طريق الصابلات</button>
+        <button class="btn-glass" onclick="flyToDZ(-0.6337, 35.6971, 13.8, 'وهران الباهية')">📍 وهران</button>
+        <button class="btn-glass" onclick="flyToDZ(6.6147, 36.3650, 14.2, 'قسنطينة وجسورها المعلقة')">📍 قسنطينة</button>
+        <button class="btn-glass" onclick="flyToDZ(5.0567, 36.7515, 13.8, 'بجاية وقمة قورايا')">📍 بجاية</button>
+        <button class="btn-glass" onclick="flyToDZ(3.6735, 32.4909, 13.5, 'غرداية ووادي ميزاب')">📍 غرداية</button>
+        <button class="btn-glass" onclick="flyToDZ(5.5228, 22.7850, 12.5, 'تمنراست وجبال الهقار')">📍 تمنراست</button>
       </div>
-
-      <div class="wilaya-card">
-        <h3 id="w3dTitle" style="color:var(--gold-bright);">📍 16 - الجزائر العاصمة</h3>
-        <p id="w3dDesc" style="font-size:0.88rem; color:var(--muted); margin-top:6px;">مقام الشهيد، القصبة العريقة، جامع الجزائر الأعظم وخليج الصابلات الساحر.</p>
-      </div>
+      <div id="realMap3D"></div>
     </div>
 
-    <!-- GAME 3: CANDY DZ SAGA -->
+    <!-- GAME 6: CANDY DZ SAGA -->
     <div id="stage-candy" class="game-stage">
       <div class="stage-bar">
         <button class="btn-glass" onclick="closeGames()">⬅ رجوع لقاعة الألعاب</button>
-        <b style="color:var(--gold-bright);">🍬 Candy DZ | النقاط: <span id="gameScore">0</span> | الحركات: <span id="gameMoves">22</span></b>
-        <button class="wa-btn" onclick="shareCandyWhatsApp()">📲 تحدى WhatsApp</button>
+        <b style="color:var(--gold-bright);">🍬 Candy DZ | المستوى <span id="sagaLevel">1</span> | النقاط: <span id="gameScore">0</span> / <span id="sagaTarget">600</span> | الحركات: <span id="gameMoves">22</span></b>
+        <div style="display:flex; gap:6px;">
+          <button class="btn-glass" onclick="initCandySaga(currentLevel)">🔄 إعادة</button>
+          <button class="wa-btn" onclick="shareCandyWhatsApp()">📲 تحدى WhatsApp</button>
+        </div>
       </div>
-      <div class="board-frame"><div class="saga-grid" id="candyGrid"></div></div>
+      <div class="star-track"><div class="star-fill" id="starFill"></div></div>
+      <div class="board-frame">
+        <div class="combo-banner" id="comboBanner">🔥 SWEET DZ!</div>
+        <div class="saga-grid" id="candyGrid"></div>
+      </div>
     </div>
   </section>
 
@@ -522,7 +585,7 @@
 <!-- SETTINGS MODAL -->
 <div class="modal-backdrop" id="settingsModal">
   <div class="modal">
-    <h3 style="color:var(--gold-bright);">⚙️ إعدادات Fennec IA v6.0</h3>
+    <h3 style="color:var(--gold-bright);">⚙️ إعدادات Fennec IA v8.0</h3>
     <label style="font-size:0.8rem; color:var(--muted);">رابط Cloudflare Worker Proxy:</label>
     <input id="proxyUrlInput" type="url" />
     <label style="font-size:0.8rem; color:var(--muted);">مفاتيح Gemini API الخاصة بك (اختياري):</label>
@@ -653,180 +716,529 @@
   function sendUserMessage() { const i = document.getElementById('textInput'); const v = normalizeDarijaInput(i.value); if (!v) return; i.value = ''; processQuery(v, false); }
   function askPreset(p) { switchTab('live', document.getElementById('tabBtnLive')); processQuery(p, handsFreeActive); }
 
-  // --- 2. POKI ARCADE HUB CONTROLLER ---
+  // --- 2. ARCADE HUB CONTROLLER ---
+  let activeGame = null;
+  function stopAllGameLoops() {
+    marioRunning = false;
+    birdRunning = false;
+    astRunning = false;
+    activeGame = null;
+  }
   function openGame(name) {
+    stopAllGameLoops();
+    activeGame = name;
     document.getElementById('pokiHub').style.display = 'none';
     document.querySelectorAll('.game-stage').forEach(s => s.classList.remove('open'));
     document.getElementById('stage-' + name).classList.add('open');
-    if (name === 'drift') startDriftGame();
-    if (name === 'candy') initCandySaga();
+    if (name === 'mario') startMarioGame();
+    if (name === 'bird') startBirdGame();
+    if (name === 'asteroids') startAsteroidsGame();
+    if (name === 'chess') initChess3D();
+    if (name === 'map3d') initReal3DMap();
+    if (name === 'candy') initCandySaga(1);
   }
   function closeGames() {
-    driftRunning = false;
+    stopAllGameLoops();
     document.querySelectorAll('.game-stage').forEach(s => s.classList.remove('open'));
     document.getElementById('pokiHub').style.display = 'grid';
   }
 
-  // --- 3. ALGER DRIFT 3D (PSEUDO-3D HIGHWAY ENGINE — ROUTE DES SABLETTES & MAQAM ECHAHID) ---
-  const driftInput = { left: false, right: false, nitro: false };
-  let driftRunning = false, driftReq = null, playerX = 0, roadOffset = 0, driftDist = 0, driftCars = [];
-
+  // Global Keyboard Router for Active Arcade Game
   window.addEventListener('keydown', (e) => {
-    if (e.key === 'ArrowLeft') driftInput.left = true;
-    if (e.key === 'ArrowRight') driftInput.right = true;
-    if (e.key === ' ') driftInput.nitro = true;
+    if (activeGame === 'mario') {
+      if (e.key === 'ArrowLeft') marioKeys.left = true;
+      if (e.key === 'ArrowRight') marioKeys.right = true;
+      if (e.key === ' ' || e.key === 'ArrowUp') { e.preventDefault(); marioJump(); }
+    } else if (activeGame === 'bird') {
+      if (e.key === ' ' || e.key === 'ArrowUp') { e.preventDefault(); birdFlap(); }
+    } else if (activeGame === 'asteroids') {
+      if (e.key === 'ArrowLeft') astKeys.left = true;
+      if (e.key === 'ArrowRight') astKeys.right = true;
+      if (e.key === 'ArrowUp') astKeys.thrust = true;
+      if (e.key === ' ') { e.preventDefault(); astShoot(); }
+    }
   });
   window.addEventListener('keyup', (e) => {
-    if (e.key === 'ArrowLeft') driftInput.left = false;
-    if (e.key === 'ArrowRight') driftInput.right = false;
-    if (e.key === ' ') driftInput.nitro = false;
+    if (e.key === 'ArrowLeft') { marioKeys.left = false; astKeys.left = false; }
+    if (e.key === 'ArrowRight') { marioKeys.right = false; astKeys.right = false; }
+    if (e.key === 'ArrowUp') { astKeys.thrust = false; }
   });
 
-  function startDriftGame() {
-    playerX = 0; roadOffset = 0; driftDist = 0;
-    driftCars = [
-      { lane: -0.55, z: 0.25, color: '#EF4444' },
-      { lane: 0.55, z: 0.62, color: '#F59E0B' },
-      { lane: 0, z: 0.92, color: '#3B82F6' }
+  // --- 3. GAME 1: SUPER FENNEC (INFINITE MARIO HTML5 PORT) ---
+  const marioKeys = { left: false, right: false };
+  let marioRunning = false, marioPlayer = null, marioCoinsList = [], marioEnemies = [], marioPlatforms = [], marioCamX = 0, marioCoinsCount = 0;
+
+  function startMarioGame() {
+    marioPlayer = { x: 110, y: 260, vx: 0, vy: 0, w: 34, h: 38, grounded: false };
+    marioCamX = 0; marioCoinsCount = 0;
+    document.getElementById('marioCoins').textContent = '0';
+    document.getElementById('marioDist').textContent = '0';
+    marioPlatforms = []; marioCoinsList = []; marioEnemies = [];
+    for (let i = 0; i < 45; i++) {
+      const px = 280 + i * 240;
+      const py = 235 + (i % 3) * 35;
+      marioPlatforms.push({ x: px, y: py, w: 120, h: 20 });
+      marioCoinsList.push({ x: px + 48, y: py - 34, taken: false });
+      if (i % 2 === 1) marioEnemies.push({ x: px + 140, y: 356, vx: -1.6, alive: true });
+    }
+    marioRunning = true;
+    requestAnimationFrame(marioLoop);
+  }
+  function marioJump() {
+    if (marioPlayer && marioPlayer.grounded) { marioPlayer.vy = -12.5; marioPlayer.grounded = false; }
+  }
+  function marioLoop() {
+    if (!marioRunning) return;
+    const c = document.getElementById('marioCanvas'), ctx = c.getContext('2d');
+    const W = c.width, H = c.height, groundY = 385;
+
+    if (marioKeys.left) marioPlayer.vx = -4.5;
+    else if (marioKeys.right) marioPlayer.vx = 4.8;
+    else marioPlayer.vx *= 0.82;
+
+    marioPlayer.vy += 0.58;
+    marioPlayer.x += marioPlayer.vx;
+    marioPlayer.y += marioPlayer.vy;
+    if (marioPlayer.x < marioCamX + 20) marioPlayer.x = marioCamX + 20;
+
+    marioPlayer.grounded = false;
+    if (marioPlayer.y + marioPlayer.h >= groundY) {
+      marioPlayer.y = groundY - marioPlayer.h; marioPlayer.vy = 0; marioPlayer.grounded = true;
+    }
+    for (const p of marioPlatforms) {
+      if (marioPlayer.vy >= 0 && marioPlayer.x + marioPlayer.w > p.x && marioPlayer.x < p.x + p.w &&
+          marioPlayer.y + marioPlayer.h >= p.y && marioPlayer.y + marioPlayer.h <= p.y + 18) {
+        marioPlayer.y = p.y - marioPlayer.h; marioPlayer.vy = 0; marioPlayer.grounded = true;
+      }
+    }
+    if (marioPlayer.x - marioCamX > W * 0.42) marioCamX = marioPlayer.x - W * 0.42;
+    document.getElementById('marioDist').textContent = Math.floor(marioPlayer.x / 20);
+
+    // Sky & Dunes
+    const sky = ctx.createLinearGradient(0, 0, 0, H);
+    sky.addColorStop(0, '#0C4A6E'); sky.addColorStop(1, '#065F46');
+    ctx.fillStyle = sky; ctx.fillRect(0, 0, W, H);
+
+    // Ground (Zellige green + gold)
+    ctx.fillStyle = '#064E3B'; ctx.fillRect(0, groundY, W, H - groundY);
+    ctx.fillStyle = '#F59E0B'; ctx.fillRect(0, groundY, W, 6);
+
+    ctx.save(); ctx.translate(-marioCamX, 0);
+    // Platforms
+    for (const p of marioPlatforms) {
+      ctx.fillStyle = '#D97706'; ctx.fillRect(p.x, p.y, p.w, p.h);
+      ctx.strokeStyle = '#FDE047'; ctx.strokeRect(p.x, p.y, p.w, p.h);
+    }
+    // Coins
+    for (const coin of marioCoinsList) {
+      if (coin.taken) continue;
+      ctx.fillStyle = '#FDE047'; ctx.beginPath(); ctx.arc(coin.x, coin.y, 11, 0, Math.PI * 2); ctx.fill();
+      if (Math.hypot((marioPlayer.x + 17) - coin.x, (marioPlayer.y + 19) - coin.y) < 30) {
+        coin.taken = true; marioCoinsCount++;
+        document.getElementById('marioCoins').textContent = marioCoinsCount;
+      }
+    }
+    // Enemies
+    for (const en of marioEnemies) {
+      if (!en.alive) continue;
+      en.x += en.vx;
+      ctx.fillStyle = '#E11D48'; ctx.fillRect(en.x, en.y, 30, 29);
+      if (marioPlayer.x + marioPlayer.w > en.x && marioPlayer.x < en.x + 30 &&
+          marioPlayer.y + marioPlayer.h > en.y && marioPlayer.y < en.y + 29) {
+        if (marioPlayer.vy > 1) { en.alive = false; marioPlayer.vy = -9; marioCoinsCount += 3; document.getElementById('marioCoins').textContent = marioCoinsCount; }
+        else { startMarioGame(); ctx.restore(); return; }
+      }
+    }
+    // Fennec Hero
+    ctx.fillStyle = '#F97316'; ctx.fillRect(marioPlayer.x, marioPlayer.y, marioPlayer.w, marioPlayer.h);
+    ctx.fillStyle = '#FFF'; ctx.fillRect(marioPlayer.x + 20, marioPlayer.y + 8, 8, 8);
+    ctx.restore();
+
+    requestAnimationFrame(marioLoop);
+  }
+
+  // --- 4. GAME 2: CLUMSY FENNEC BIRD (CLUMSY-BIRD PORT) ---
+  let birdRunning = false, birdY = 200, birdVy = 0, birdPipes = [], birdScore = 0;
+  let birdBest = parseInt(localStorage.getItem('fennec_bird_best') || '0', 10);
+
+  function startBirdGame() {
+    birdY = 200; birdVy = 0; birdScore = 0;
+    document.getElementById('birdScore').textContent = '0';
+    document.getElementById('birdBest').textContent = birdBest;
+    birdPipes = [
+      { x: 460, top: 130, passed: false },
+      { x: 740, top: 185, passed: false },
+      { x: 1020, top: 110, passed: false }
     ];
-    driftRunning = true;
-    if (driftReq) cancelAnimationFrame(driftReq);
-    driftLoop();
+    birdRunning = true;
+    requestAnimationFrame(birdLoop);
   }
+  function birdFlap() { if (birdRunning) birdVy = -7.8; else startBirdGame(); }
+  function birdLoop() {
+    if (!birdRunning) return;
+    const c = document.getElementById('birdCanvas'), ctx = c.getContext('2d');
+    const W = c.width, H = c.height, gap = 135;
 
-  function driftLoop() {
-    if (!driftRunning) return;
-    const canvas = document.getElementById('driftCanvas');
-    const ctx = canvas.getContext('2d');
-    const W = canvas.width, H = canvas.height, horizon = H * 0.42;
+    birdVy += 0.42; birdY += birdVy;
+    ctx.fillStyle = '#071E26'; ctx.fillRect(0, 0, W, H);
 
-    const speed = driftInput.nitro ? 0.022 : 0.013;
-    roadOffset = (roadOffset + speed * 12) % 1;
-    driftDist += driftInput.nitro ? 4 : 2;
-    if (driftInput.left) playerX = Math.max(-0.82, playerX - 0.045);
-    if (driftInput.right) playerX = Math.min(0.82, playerX + 0.045);
+    for (const p of birdPipes) {
+      p.x -= 3.4;
+      if (p.x < -70) { p.x = 780; p.top = 75 + Math.random() * 190; p.passed = false; }
+      ctx.fillStyle = '#10B981';
+      ctx.fillRect(p.x, 0, 62, p.top);
+      ctx.fillRect(p.x, p.top + gap, 62, H - p.top - gap);
+      ctx.strokeStyle = '#FDE047'; ctx.lineWidth = 2;
+      ctx.strokeRect(p.x, 0, 62, p.top);
+      ctx.strokeRect(p.x, p.top + gap, 62, H - p.top - gap);
 
-    document.getElementById('driftScore').textContent = Math.floor(driftDist);
-    document.getElementById('driftSpeed').textContent = driftInput.nitro ? 245 : 140;
-
-    // Sky (Algiers Sunset / Night)
-    const sky = ctx.createLinearGradient(0, 0, 0, horizon);
-    sky.addColorStop(0, '#07131E'); sky.addColorStop(0.6, '#1E1B4B'); sky.addColorStop(1, '#991B1B');
-    ctx.fillStyle = sky; ctx.fillRect(0, 0, W, horizon);
-
-    // Maqam Echahid Silhouette on Horizon
-    ctx.fillStyle = '#090D12';
-    ctx.beginPath();
-    ctx.moveTo(W * 0.47, horizon); ctx.quadraticCurveTo(W * 0.49, horizon - 55, W * 0.50, horizon - 82);
-    ctx.quadraticCurveTo(W * 0.51, horizon - 55, W * 0.53, horizon);
-    ctx.fill();
-    // Algiers Bay Sea & Ground
-    ctx.fillStyle = '#0B2B22'; ctx.fillRect(0, horizon, W, H - horizon);
-
-    // 3D Perspective Road (Route des Sablettes)
-    const roadTopW = 70, roadBotW = W * 0.86;
-    ctx.fillStyle = '#1E293B';
-    ctx.beginPath();
-    ctx.moveTo(W/2 - roadTopW/2, horizon); ctx.lineTo(W/2 + roadTopW/2, horizon);
-    ctx.lineTo(W/2 + roadBotW/2, H); ctx.lineTo(W/2 - roadBotW/2, H);
-    ctx.closePath(); ctx.fill();
-
-    // Red/White/Green Curbs & Dashed Lines
-    for (let i = 0; i < 12; i++) {
-      const p1 = Math.pow((i + roadOffset) / 12, 2.2);
-      const p2 = Math.pow((i + 0.5 + roadOffset) / 12, 2.2);
-      const y1 = horizon + p1 * (H - horizon), y2 = horizon + p2 * (H - horizon);
-      ctx.strokeStyle = i % 2 === 0 ? '#FDE047' : 'rgba(255,255,255,0.25)';
-      ctx.lineWidth = Math.max(1, p1 * 5);
-      ctx.beginPath(); ctx.moveTo(W/2, y1); ctx.lineTo(W/2, y2); ctx.stroke();
-    }
-
-    // Traffic Cars in 3D Perspective
-    for (const car of driftCars) {
-      car.z += speed;
-      if (car.z > 1.05) {
-        car.z = 0.05;
-        car.lane = [-0.58, 0, 0.58][Math.floor(Math.random() * 3)];
+      if (!p.passed && p.x + 62 < 140) {
+        p.passed = true; birdScore++;
+        document.getElementById('birdScore').textContent = birdScore;
+        if (birdScore > birdBest) { birdBest = birdScore; localStorage.setItem('fennec_bird_best', String(birdBest)); document.getElementById('birdBest').textContent = birdBest; }
       }
-      const depth = Math.pow(car.z, 2.1);
-      const cy = horizon + depth * (H - horizon);
-      const roadW = roadTopW + depth * (roadBotW - roadTopW);
-      const cx = W/2 + car.lane * (roadW * 0.36);
-      const cw = 18 + depth * 72, ch = 12 + depth * 44;
-
-      ctx.fillStyle = car.color;
-      ctx.fillRect(cx - cw/2, cy - ch, cw, ch);
-      ctx.fillStyle = '#FEF08A';
-      ctx.fillRect(cx - cw/2 + 4, cy - ch/2, 6, 4);
-      ctx.fillRect(cx + cw/2 - 10, cy - ch/2, 6, 4);
-
-      // Collision check
-      if (car.z > 0.86 && car.z < 0.99 && Math.abs(car.lane - playerX) < 0.32) {
-        driftRunning = false;
-        ctx.fillStyle = 'rgba(0,0,0,0.68)'; ctx.fillRect(0, 0, W, H);
-        ctx.fillStyle = '#FDE047'; ctx.font = '900 32px Cairo'; ctx.textAlign = 'center';
-        ctx.fillText(`💥 حادث في طريق الصابلات! ${Math.floor(driftDist)}m`, W/2, H/2);
-        return;
+      if (156 > p.x && 124 < p.x + 62 && (birdY - 16 < p.top || birdY + 16 > p.top + gap)) {
+        birdRunning = false;
       }
     }
+    if (birdY < 16 || birdY > H - 16) birdRunning = false;
 
-    // Player Sports Car (Algerian Emerald + Neon Tail)
-    const px = W/2 + playerX * (roadBotW * 0.36), py = H - 34;
-    ctx.fillStyle = driftInput.nitro ? '#F43F5E' : '#10B981';
-    ctx.fillRect(px - 36, py - 32, 72, 34);
-    ctx.fillStyle = '#0F172A'; ctx.fillRect(px - 24, py - 42, 48, 14);
-    if (driftInput.nitro) {
-      ctx.fillStyle = '#FDE047';
-      ctx.beginPath(); ctx.moveTo(px - 16, py + 2); ctx.lineTo(px, py + 24); ctx.lineTo(px + 16, py + 2); ctx.fill();
+    // Fennec Flyer
+    ctx.fillStyle = '#F59E0B'; ctx.beginPath(); ctx.arc(140, birdY, 18, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#FFF'; ctx.beginPath(); ctx.arc(147, birdY - 5, 5, 0, Math.PI * 2); ctx.fill();
+
+    if (!birdRunning) {
+      ctx.fillStyle = 'rgba(0,0,0,0.65)'; ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = '#FDE047'; ctx.font = '900 30px Cairo'; ctx.textAlign = 'center';
+      ctx.fillText(`انتهت الجولة! النقاط: ${birdScore} — اضغط للإعادة`, W / 2, H / 2);
+      return;
+    }
+    requestAnimationFrame(birdLoop);
+  }
+
+  // --- 5. GAME 3: SAHARA ASTEROIDS (HTML5-ASTEROIDS PORT) ---
+  const astKeys = { left: false, right: false, thrust: false };
+  let astRunning = false, ship = null, bullets = [], rocks = [], astScore = 0, astLives = 3;
+
+  function startAsteroidsGame() {
+    ship = { x: 360, y: 225, vx: 0, vy: 0, angle: -Math.PI / 2, invuln: 90 };
+    bullets = []; rocks = []; astScore = 0; astLives = 3;
+    document.getElementById('astScore').textContent = '0';
+    document.getElementById('astLives').textContent = '3';
+    for (let i = 0; i < 6; i++) spawnRock(Math.random() * 720, Math.random() < 0.5 ? 30 : 420, 38);
+    astRunning = true;
+    requestAnimationFrame(astLoop);
+  }
+  function spawnRock(x, y, r) {
+    const a = Math.random() * Math.PI * 2, sp = 1.2 + Math.random() * 1.4;
+    rocks.push({ x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp, r });
+  }
+  function astShoot() {
+    if (!astRunning || !ship) return;
+    bullets.push({ x: ship.x + Math.cos(ship.angle) * 18, y: ship.y + Math.sin(ship.angle) * 18, vx: Math.cos(ship.angle) * 8.5, vy: Math.sin(ship.angle) * 8.5, life: 55 });
+  }
+  function astLoop() {
+    if (!astRunning) return;
+    const c = document.getElementById('astCanvas'), ctx = c.getContext('2d');
+    const W = c.width, H = c.height;
+
+    if (astKeys.left) ship.angle -= 0.07;
+    if (astKeys.right) ship.angle += 0.07;
+    if (astKeys.thrust) { ship.vx += Math.cos(ship.angle) * 0.16; ship.vy += Math.sin(ship.angle) * 0.16; }
+    ship.vx *= 0.99; ship.vy *= 0.99;
+    ship.x = (ship.x + ship.vx + W) % W; ship.y = (ship.y + ship.vy + H) % H;
+    if (ship.invuln > 0) ship.invuln--;
+
+    ctx.fillStyle = '#03080C'; ctx.fillRect(0, 0, W, H);
+
+    // Bullets
+    ctx.fillStyle = '#F43F5E';
+    bullets = bullets.filter(b => b.life-- > 0);
+    for (const b of bullets) {
+      b.x = (b.x + b.vx + W) % W; b.y = (b.y + b.vy + H) % H;
+      ctx.beginPath(); ctx.arc(b.x, b.y, 3.5, 0, Math.PI * 2); ctx.fill();
     }
 
-    driftReq = requestAnimationFrame(driftLoop);
+    // Rocks
+    ctx.strokeStyle = '#FDE047'; ctx.lineWidth = 2.2;
+    for (let i = rocks.length - 1; i >= 0; i--) {
+      const rk = rocks[i];
+      rk.x = (rk.x + rk.vx + W) % W; rk.y = (rk.y + rk.vy + H) % H;
+      ctx.beginPath(); ctx.arc(rk.x, rk.y, rk.r, 0, Math.PI * 2); ctx.stroke();
+
+      for (let j = bullets.length - 1; j >= 0; j--) {
+        if (Math.hypot(bullets[j].x - rk.x, bullets[j].y - rk.y) < rk.r) {
+          bullets.splice(j, 1);
+          rocks.splice(i, 1);
+          astScore += 50; document.getElementById('astScore').textContent = astScore;
+          if (rk.r > 20) { spawnRock(rk.x, rk.y, rk.r * 0.58); spawnRock(rk.x, rk.y, rk.r * 0.58); }
+          if (!rocks.length) { for (let k = 0; k < 6; k++) spawnRock(10, 10, 38); }
+          break;
+        }
+      }
+      if (ship.invuln === 0 && Math.hypot(ship.x - rk.x, ship.y - rk.y) < rk.r + 12) {
+        astLives--; document.getElementById('astLives').textContent = astLives;
+        ship.x = W / 2; ship.y = H / 2; ship.vx = 0; ship.vy = 0; ship.invuln = 90;
+        if (astLives <= 0) { astRunning = false; return; }
+      }
+    }
+
+    // Vector Ship
+    ctx.save(); ctx.translate(ship.x, ship.y); ctx.rotate(ship.angle);
+    ctx.strokeStyle = ship.invuln % 10 > 5 ? '#94A3B8' : '#34D399'; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.moveTo(18, 0); ctx.lineTo(-13, -11); ctx.lineTo(-8, 0); ctx.lineTo(-13, 11); ctx.closePath(); ctx.stroke();
+    ctx.restore();
+
+    requestAnimationFrame(astLoop);
   }
 
-  // --- 4. CARTOGRAPHIE ALGERIE 3D ---
-  let currentWilayaName = 'الجزائر العاصمة';
-  function selectWilaya3D(title, desc) {
-    currentWilayaName = title;
-    document.getElementById('w3dTitle').textContent = '📍 ' + title;
-    document.getElementById('w3dDesc').textContent = desc;
+  // --- 6. GAME 4: 3D HARTWIG CHESS SET (ZELLIGE EDITION + AI OPPONENT) ---
+  const CHESS_GLYPHS = { r:'♜', n:'♞', b:'♝', q:'♛', k:'♚', p:'♟', R:'♖', N:'♘', B:'♗', Q:'♕', K:'♔', P:'♙' };
+  let chessGrid = [], chessSel = null, chessMoves = [], chessTilt = 28;
+
+  function initChess3D() {
+    chessGrid = [
+      ['r','n','b','q','k','b','n','r'],
+      ['p','p','p','p','p','p','p','p'],
+      ['','','','','','','',''],
+      ['','','','','','','',''],
+      ['','','','','','','',''],
+      ['','','','','','','',''],
+      ['P','P','P','P','P','P','P','P'],
+      ['R','N','B','Q','K','B','N','R']
+    ];
+    chessSel = null; chessMoves = [];
+    document.getElementById('chessStatus').textContent = '♟️ شطرنج 3D Zellige — دورك (الأبيض)';
+    renderChess3D();
+  }
+  function toggleChessTilt() {
+    chessTilt = chessTilt === 28 ? 0 : 28;
+    document.getElementById('chessBoard3D').style.transform = `rotateX(${chessTilt}deg)`;
+  }
+  function isWhite(p) { return p && p === p.toUpperCase(); }
+  function isBlack(p) { return p && p === p.toLowerCase(); }
+
+  function getLegalMoves(r, c, board) {
+    const p = board[r][c]; if (!p) return [];
+    const w = isWhite(p), res = [], t = p.toLowerCase();
+    const add = (nr, nc) => {
+      if (nr < 0 || nr > 7 || nc < 0 || nc > 7) return false;
+      const target = board[nr][nc];
+      if (!target) { res.push([nr, nc]); return true; }
+      if (w ? isBlack(target) : isWhite(target)) res.push([nr, nc]);
+      return false;
+    };
+    if (t === 'p') {
+      const dir = w ? -1 : 1, start = w ? 6 : 1;
+      if (board[r + dir] && !board[r + dir][c]) {
+        res.push([r + dir, c]);
+        if (r === start && !board[r + 2 * dir][c]) res.push([r + 2 * dir, c]);
+      }
+      for (const dc of [-1, 1]) {
+        const trg = board[r + dir]?.[c + dc];
+        if (trg && (w ? isBlack(trg) : isWhite(trg))) res.push([r + dir, c + dc]);
+      }
+    } else if (t === 'n') {
+      for (const [dr, dc] of [[-2,-1],[-2,1],[-1,-2],[-1,2],[1,-2],[1,2],[2,-1],[2,1]]) add(r + dr, c + dc);
+    } else if (t === 'k') {
+      for (let dr = -1; dr <= 1; dr++) for (let dc = -1; dc <= 1; dc++) if (dr || dc) add(r + dr, c + dc);
+    } else {
+      const dirs = t === 'r' ? [[1,0],[-1,0],[0,1],[0,-1]] : t === 'b' ? [[1,1],[1,-1],[-1,1],[-1,-1]] : [[1,0],[-1,0],[0,1],[0,-1],[1,1],[1,-1],[-1,1],[-1,-1]];
+      for (const [dr, dc] of dirs) { let nr = r + dr, nc = c + dc; while (add(nr, nc)) { nr += dr; nc += dc; } }
+    }
+    return res;
   }
 
-  // --- 5. CANDY DZ SAGA ---
+  function renderChess3D() {
+    const el = document.getElementById('chessBoard3D'); el.innerHTML = '';
+    for (let r = 0; r < 8; r++) {
+      for (let c = 0; c < 8; c++) {
+        const sq = document.createElement('div');
+        sq.className = 'sq ' + ((r + c) % 2 === 0 ? 'light' : 'dark');
+        if (chessSel && chessSel[0] === r && chessSel[1] === c) sq.classList.add('sel');
+        if (chessMoves.some(m => m[0] === r && m[1] === c)) sq.classList.add('hint');
+        const p = chessGrid[r][c];
+        if (p) sq.innerHTML = `<span class="piece-3d ${isWhite(p) ? 'piece-w' : 'piece-b'}">${CHESS_GLYPHS[p]}</span>`;
+        sq.onclick = () => onChessSquare(r, c);
+        el.appendChild(sq);
+      }
+    }
+  }
+
+  function onChessSquare(r, c) {
+    if (chessSel && chessMoves.some(m => m[0] === r && m[1] === c)) {
+      const [sr, sc] = chessSel;
+      chessGrid[r][c] = chessGrid[sr][sc];
+      if (chessGrid[r][c] === 'P' && r === 0) chessGrid[r][c] = 'Q';
+      chessGrid[sr][sc] = '';
+      chessSel = null; chessMoves = [];
+      renderChess3D();
+      document.getElementById('chessStatus').textContent = '🤖 Fennec IA راهو يخمم...';
+      setTimeout(aiChessReply, 350);
+      return;
+    }
+    if (isWhite(chessGrid[r][c])) {
+      chessSel = [r, c];
+      chessMoves = getLegalMoves(r, c, chessGrid);
+    } else { chessSel = null; chessMoves = []; }
+    renderChess3D();
+  }
+
+  function aiChessReply() {
+    const all = [];
+    for (let r = 0; r < 8; r++) for (let c = 0; c < 8; c++) {
+      if (isBlack(chessGrid[r][c])) {
+        for (const [nr, nc] of getLegalMoves(r, c, chessGrid)) {
+          const cap = chessGrid[nr][nc] ? 10 : 0;
+          all.push({ sr: r, sc: c, nr, nc, score: cap + Math.random() });
+        }
+      }
+    }
+    if (!all.length) { document.getElementById('chessStatus').textContent = '🏆 مبروك! ربحت الطرح!'; return; }
+    all.sort((a, b) => b.score - a.score);
+    const mv = all[0];
+    chessGrid[mv.nr][mv.nc] = chessGrid[mv.sr][mv.sc];
+    if (chessGrid[mv.nr][mv.nc] === 'p' && mv.nr === 7) chessGrid[mv.nr][mv.nc] = 'q';
+    chessGrid[mv.sr][mv.sc] = '';
+    document.getElementById('chessStatus').textContent = '♟️ شطرنج 3D Zellige — دورك (الأبيض)';
+    renderChess3D();
+  }
+
+  // --- 7. GAME 5: REAL MAPLIBRE 3D ALGERIA MAP ---
+  let dzMap = null, activeCityLabel = 'الجزائر العاصمة ومقام الشهيد';
+  function initReal3DMap() {
+    if (dzMap) { dzMap.resize(); return; }
+    if (typeof maplibregl === 'undefined') return;
+    dzMap = new maplibregl.Map({
+      container: 'realMap3D',
+      style: 'https://tiles.openfreemap.org/styles/liberty',
+      center: [3.0588, 36.7538], zoom: 14.2, pitch: 60, bearing: -20, antialias: true
+    });
+    dzMap.addControl(new maplibregl.NavigationControl(), 'top-left');
+    [
+      { lng: 3.0588, lat: 36.7538, name: '🇩🇿 الجزائر العاصمة — مقام الشهيد' },
+      { lng: 3.1120, lat: 36.7370, name: '🌊 طريق الصابلات & جامع الجزائر' },
+      { lng: -0.6337, lat: 35.6971, name: '📍 وهران الباهية' },
+      { lng: 6.6147, lat: 36.3650, name: '🌉 قسنطينة — الجسور المعلقة' },
+      { lng: 5.0567, lat: 36.7515, name: '⛰️ بجاية — قورايا' },
+      { lng: 3.6735, lat: 32.4909, name: '🏜️ غرداية — وادي ميزاب' },
+      { lng: 5.5228, lat: 22.7850, name: '☀️ تمنراست — الهقار' }
+    ].forEach(m => {
+      new maplibregl.Marker({ color: '#E11D48' })
+        .setLngLat([m.lng, m.lat])
+        .setPopup(new maplibregl.Popup({ offset: 25 }).setHTML(`<b style="color:#090D0B;font-family:Cairo">${m.name}</b>`))
+        .addTo(dzMap);
+    });
+  }
+  function flyToDZ(lng, lat, zoom, label) {
+    activeCityLabel = label;
+    if (dzMap) dzMap.flyTo({ center: [lng, lat], zoom, pitch: 62, bearing: -15, speed: 1.4, essential: true });
+  }
+
+  // --- 8. GAME 6: CANDY DZ SAGA ---
   const SAGA_ICONS = ['🍓', '🌿', '🦊', '⚽', '🫖', '🍯'];
-  let sagaBoard = [], selectedCell = null, score = 0, moves = 22;
-  function initCandySaga() {
-    score = 0; moves = 22; selectedCell = null;
+  const COMBO_WORDS = ['🍬 SWEET DZ!', '🔥 YA SALAM!', '⚡ DELICIOUS!', '👑 SAHIT KHOUYA!'];
+  let sagaBoard = [], selectedCell = null, score = 0, moves = 22, currentLevel = 1, targetScore = 600, isAnimating = false;
+
+  function initCandySaga(level = 1) {
+    currentLevel = level; targetScore = 600 + (level - 1) * 450; moves = 22; score = 0; selectedCell = null; isAnimating = false;
+    document.getElementById('sagaLevel').textContent = currentLevel;
+    document.getElementById('sagaTarget').textContent = targetScore;
     document.getElementById('gameScore').textContent = score;
     document.getElementById('gameMoves').textContent = moves;
-    sagaBoard = Array.from({ length: 64 }, () => Math.floor(Math.random() * 6));
+    document.getElementById('starFill').style.width = '0%';
+    sagaBoard = Array.from({ length: 64 }, () => ({ type: Math.floor(Math.random() * 6), special: null, drop: false }));
+    while (findMatchGroups().length) findMatchGroups().forEach(g => g.forEach(i => { sagaBoard[i].type = Math.floor(Math.random() * 6); }));
     renderSagaBoard();
   }
   function renderSagaBoard() {
-    const g = document.getElementById('candyGrid'); g.innerHTML = '';
-    sagaBoard.forEach((t, i) => {
-      const c = document.createElement('div');
-      c.className = 'candy-cell' + (selectedCell === i ? ' selected' : '');
-      c.innerHTML = `<div class="gem g-${t}">${SAGA_ICONS[t]}</div>`;
-      c.onclick = () => {
-        if (moves <= 0) return;
-        if (selectedCell === null) { selectedCell = i; renderSagaBoard(); return; }
-        const r1 = Math.floor(selectedCell/8), c1 = selectedCell%8, r2 = Math.floor(i/8), c2 = i%8;
-        if (Math.abs(r1-r2)+Math.abs(c1-c2) === 1) {
-          [sagaBoard[selectedCell], sagaBoard[i]] = [sagaBoard[i], sagaBoard[selectedCell]];
-          score += 75; moves--;
-          document.getElementById('gameScore').textContent = score;
-          document.getElementById('gameMoves').textContent = moves;
-        }
-        selectedCell = null; renderSagaBoard();
-      };
-      g.appendChild(c);
+    const grid = document.getElementById('candyGrid'); grid.innerHTML = '';
+    sagaBoard.forEach((cell, idx) => {
+      const el = document.createElement('div');
+      el.className = 'candy-cell' + (selectedCell === idx ? ' selected' : '') + (cell.drop ? ' drop' : '');
+      const gem = document.createElement('div');
+      gem.className = `gem g-${cell.type}` + (cell.special === 'H' ? ' special-h' : '') + (cell.special === 'B' ? ' special-bomb' : '');
+      gem.textContent = cell.special === 'B' ? '💥' : SAGA_ICONS[cell.type];
+      el.appendChild(gem); el.onclick = () => onSagaClick(idx); grid.appendChild(el); cell.drop = false;
     });
   }
+  function onSagaClick(idx) {
+    if (isAnimating || moves <= 0) return;
+    if (selectedCell === null) { selectedCell = idx; renderSagaBoard(); return; }
+    if (selectedCell === idx) { selectedCell = null; renderSagaBoard(); return; }
+    const r1 = Math.floor(selectedCell / 8), c1 = selectedCell % 8, r2 = Math.floor(idx / 8), c2 = idx % 8;
+    if (Math.abs(r1 - r2) + Math.abs(c1 - c2) !== 1) { selectedCell = idx; renderSagaBoard(); return; }
+    const a = selectedCell, b = idx;
+    [sagaBoard[a], sagaBoard[b]] = [sagaBoard[b], sagaBoard[a]];
+    selectedCell = null;
+    if (sagaBoard[a].special === 'B' || sagaBoard[b].special === 'B') {
+      const t = sagaBoard[a].special === 'B' ? sagaBoard[b].type : sagaBoard[a].type;
+      moves--; document.getElementById('gameMoves').textContent = moves;
+      const toPop = new Set([a, b]); sagaBoard.forEach((c, i) => { if (c.type === t) toPop.add(i); });
+      triggerPopCycle(toPop, 1); return;
+    }
+    if (findMatchGroups().length) { moves--; document.getElementById('gameMoves').textContent = moves; processSagaCascades(1); }
+    else { [sagaBoard[a], sagaBoard[b]] = [sagaBoard[b], sagaBoard[a]]; renderSagaBoard(); }
+  }
+  function findMatchGroups() {
+    const groups = [];
+    for (let r = 0; r < 8; r++) {
+      let run = [r * 8];
+      for (let c = 1; c < 8; c++) { const i = r * 8 + c; if (sagaBoard[i].type === sagaBoard[run[0]].type) run.push(i); else { if (run.length >= 3) groups.push(run); run = [i]; } }
+      if (run.length >= 3) groups.push(run);
+    }
+    for (let c = 0; c < 8; c++) {
+      let run = [c];
+      for (let r = 1; r < 8; r++) { const i = r * 8 + c; if (sagaBoard[i].type === sagaBoard[run[0]].type) run.push(i); else { if (run.length >= 3) groups.push(run); run = [i]; } }
+      if (run.length >= 3) groups.push(run);
+    }
+    return groups;
+  }
+  function processSagaCascades(combo) {
+    const groups = findMatchGroups();
+    if (!groups.length) {
+      isAnimating = false; renderSagaBoard();
+      if (score >= targetScore) setTimeout(() => { if (confirm(`🏆 ربحت المستوى ${currentLevel}! تروح للمستوى ${currentLevel+1}؟`)) initCandySaga(currentLevel+1); }, 200);
+      else if (moves <= 0) setTimeout(() => { if (confirm(`كملو الحركات بـ ${score} نقطة! تعاود؟`)) initCandySaga(currentLevel); }, 200);
+      return;
+    }
+    const toPop = new Set(), spawnSpecial = [];
+    groups.forEach(g => {
+      g.forEach(i => { toPop.add(i); if (sagaBoard[i].special === 'H') { const row = Math.floor(i / 8); for (let cc = 0; cc < 8; cc++) toPop.add(row * 8 + cc); } });
+      if (g.length === 4) spawnSpecial.push({ idx: g[1], type: sagaBoard[g[1]].type, special: 'H' });
+      if (g.length >= 5) spawnSpecial.push({ idx: g[2], type: sagaBoard[g[2]].type, special: 'B' });
+    });
+    triggerPopCycle(toPop, combo, spawnSpecial);
+  }
+  function triggerPopCycle(toPop, combo, spawnSpecial = []) {
+    isAnimating = true;
+    const cells = document.querySelectorAll('.candy-cell');
+    toPop.forEach(i => cells[i] && cells[i].classList.add('pop'));
+    score += toPop.size * 25 * combo;
+    document.getElementById('gameScore').textContent = score;
+    document.getElementById('starFill').style.width = Math.min(100, Math.round((score / targetScore) * 100)) + '%';
+    if (combo >= 2 || toPop.size >= 4) {
+      const b = document.getElementById('comboBanner');
+      b.textContent = COMBO_WORDS[Math.min(combo - 1, COMBO_WORDS.length - 1)];
+      b.classList.add('show'); setTimeout(() => b.classList.remove('show'), 700);
+    }
+    setTimeout(() => {
+      toPop.forEach(i => { sagaBoard[i] = null; });
+      spawnSpecial.forEach(sp => { sagaBoard[sp.idx] = { type: sp.type, special: sp.special, drop: false }; });
+      for (let c = 0; c < 8; c++) {
+        let writeRow = 7;
+        for (let r = 7; r >= 0; r--) { const idx = r * 8 + c; if (sagaBoard[idx] !== null) { sagaBoard[writeRow * 8 + c] = sagaBoard[idx]; if (writeRow !== r) sagaBoard[writeRow * 8 + c].drop = true; writeRow--; } }
+        for (let r = writeRow; r >= 0; r--) sagaBoard[r * 8 + c] = { type: Math.floor(Math.random() * 6), special: null, drop: true };
+      }
+      renderSagaBoard();
+      setTimeout(() => processSagaCascades(combo + 1), 240);
+    }, 240);
+  }
   function shareCandyWhatsApp() {
-    window.open(`https://wa.me/?text=${encodeURIComponent('🎮🇩🇿 راني نلعب في Fennec IA Arcade DZ 3D! جربوه: ' + window.location.href)}`, '_blank');
+    window.open(`https://wa.me/?text=${encodeURIComponent('🍬🇩🇿 وصلت للمستوى ' + currentLevel + ' بـ ' + score + ' نقطة في Candy DZ Saga على Fennec IA! جربوه: ' + window.location.href)}`, '_blank');
   }
 
-  // --- 6. QUIZ & NAV ---
+  // --- 9. QUIZ & NAV ---
   const QUIZ_BANK = [
     { q: 'في أي سنة اندلعت الثورة التحريرية الجزائرية الكبرى؟', opts: ['1954', '1962', '1945'], a: 0 },
     { q: 'ما هو النادي الجزائري الملقب بـ "العميد"؟', opts: ['مولودية الجزائر (MCA)', 'شبيبة القبائل (JSK)', 'اتحاد العاصمة (USMA)'], a: 0 },
@@ -848,7 +1260,7 @@
     });
   }
   function switchTab(id, btn) {
-    driftRunning = false;
+    stopAllGameLoops();
     document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
     document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
     document.getElementById('tab-' + id).classList.add('active');
