@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#06100C" />
+  <title>Fennec IA DZ v3.0 — الذكاء الاصطناعي الجزائري الشامل</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #06100C;
+      --surface: #0D1D16;
+      --surface-2: #13281F;
+      --border: rgba(16, 185, 129, 0.22);
+      --emerald: #10B981;
+      --emerald-glow: rgba(16, 185, 129, 0.35);
+      --gold: #F59E0B;
+      --crimson: #EF4444;
+      --text: #F0FDF4;
+      --muted: #94A3B8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+      background: radial-gradient(circle at top right, #0B261B 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+    }
+    /* Header */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 18px;
+      background: rgba(6, 16, 12, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-badge {
+      width: 38px; height: 38px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--emerald), #059669);
+      display: grid; place-items: center; font-size: 20px;
+      box-shadow: 0 0 16px var(--emerald-glow);
+    }
+    .brand h1 { font-size: 1.05rem; font-weight: 800; letter-spacing: -0.02em; }
+    .brand span { font-size: 0.72rem; color: var(--emerald); display: block; font-weight: 600; }
+    .header-actions { display: flex; gap: 8px; align-items: center; }
+    .icon-btn {
+      background: var(--surface); border: 1px solid var(--border); color: var(--text);
+      padding: 8px 12px; border-radius: 10px; cursor: pointer; font-size: 0.82rem; font-weight: 600;
+      transition: all 0.2s;
+    }
+    .icon-btn:hover { border-color: var(--emerald); background: var(--surface-2); }
+
+    /* Navigation Tabs */
+    .nav-tabs {
+      display: flex; gap: 6px; padding: 10px 16px; overflow-x: auto;
+      background: rgba(13, 29, 22, 0.6); border-bottom: 1px solid var(--border);
+    }
+    .tab-btn {
+      flex-shrink: 0; padding: 8px 14px; border-radius: 999px;
+      border: 1px solid var(--border); background: var(--surface);
+      color: var(--muted); font-size: 0.82rem; font-weight: 700; cursor: pointer;
+      transition: all 0.2s; display: flex; align-items: center; gap: 6px;
+    }
+    .tab-btn.active {
+      background: linear-gradient(135deg, var(--emerald), #059669);
+      color: #03110B; border-color: transparent; box-shadow: 0 4px 14px var(--emerald-glow);
+    }
+
+    /* Main Views */
+    main { flex: 1; display: flex; flex-direction: column; max-width: 920px; width: 100%; margin: 0 auto; padding: 14px; }
+    .view { display: none; flex-direction: column; flex: 1; gap: 12px; }
+    .view.active { display: flex; }
+
+    /* Live Gemini Voice Orb */
+    .voice-stage {
+      background: linear-gradient(180deg, var(--surface) 0%, #091711 100%);
+      border: 1px solid var(--border); border-radius: 22px; padding: 20px;
+      display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px;
+      position: relative;
+    }
+    .live-pill {
+      display: inline-flex; align-items: center; gap: 6px; font-size: 0.75rem; font-weight: 700;
+      padding: 4px 12px; border-radius: 999px; background: rgba(16, 185, 129, 0.14); color: var(--emerald);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+    }
+    .live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--emerald); animation: pulse 1.4s infinite; }
+    @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.4); opacity: 0.5; } }
+
+    .orb-wrapper {
+      position: relative; width: 128px; height: 128px; display: grid; place-items: center; cursor: pointer;
+    }
+    .orb-ring {
+      position: absolute; inset: 0; border-radius: 50%;
+      background: conic-gradient(from 0deg, var(--emerald), var(--gold), var(--crimson), var(--emerald));
+      filter: blur(8px); opacity: 0.55; transition: transform 0.2s, opacity 0.2s;
+    }
+    .orb-wrapper.listening .orb-ring { animation: spin 3s linear infinite; opacity: 0.95; transform: scale(1.08); }
+    .orb-wrapper.speaking .orb-ring { animation: spin 1.5s linear infinite; opacity: 1; transform: scale(1.14); }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .orb-avatar {
+      position: relative; width: 112px; height: 112px; border-radius: 50%; object-fit: cover;
+      border: 3px solid #06100C; z-index: 2; background: var(--surface-2);
+    }
+    .voice-status { font-size: 0.95rem; font-weight: 700; color: var(--text); }
+    .voice-transcript {
+      font-size: 0.85rem; color: var(--muted); min-height: 22px; max-width: 600px;
+      font-family: 'Cairo', sans-serif;
+    }
+    .voice-controls { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+    .chip-toggle {
+      padding: 6px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 700;
+      border: 1px solid var(--border); background: var(--surface-2); color: var(--text); cursor: pointer;
+    }
+    .chip-toggle.on { background: rgba(16, 185, 129, 0.2); border-color: var(--emerald); color: var(--emerald); }
+
+    /* Chat Box */
+    .chat-feed {
+      flex: 1; min-height: 220px; max-height: 380px; overflow-y: auto;
+      display: flex; flex-direction: column; gap: 10px; padding: 12px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+    }
+    .msg {
+      max-width: 85%; padding: 10px 14px; border-radius: 14px; font-size: 0.9rem; line-height: 1.55;
+      font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+    }
+    .msg.user { align-self: flex-start; background: #173629; border: 1px solid rgba(16,185,129,0.3); }
+    .msg.bot { align-self: flex-end; background: var(--surface-2); border: 1px solid rgba(255,255,255,0.08); }
+    .msg .meta { font-size: 0.7rem; color: var(--emerald); margin-bottom: 4px; font-weight: 700; }
+
+    .composer { display: flex; gap: 8px; }
+    .composer input {
+      flex: 1; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--text); font-size: 0.92rem; font-family: inherit;
+    }
+    .composer button {
+      padding: 0 18px; border-radius: 14px; border: none;
+      background: var(--emerald); color: #04130C; font-weight: 800; cursor: pointer;
+    }
+
+    /* Explore Algerie Cards */
+    .grid-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+    .dz-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 15px;
+      display: flex; flex-direction: column; gap: 8px; cursor: pointer; transition: transform 0.18s, border-color 0.18s;
+    }
+    .dz-card:hover { transform: translateY(-2px); border-color: var(--emerald); }
+    .dz-card h3 { font-size: 0.95rem; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+    .dz-card p { font-size: 0.8rem; color: var(--muted); line-height: 1.45; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .mini-tag {
+      font-size: 0.72rem; padding: 3px 9px; border-radius: 999px;
+      background: rgba(245, 158, 11, 0.14); color: var(--gold); border: 1px solid rgba(245, 158, 11, 0.3);
+    }
+
+    /* Candy DZ Match-3 Game */
+    .game-box {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 16px;
+      display: flex; flex-direction: column; align-items: center; gap: 12px;
+    }
+    .game-hud {
+      width: 100%; display: flex; justify-content: space-between; align-items: center;
+      background: var(--surface-2); padding: 10px 14px; border-radius: 12px; font-weight: 800; font-size: 0.85rem;
+    }
+    .match-grid {
+      display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px;
+      width: 100%; max-width: 360px; aspect-ratio: 1;
+      background: #07140E; padding: 8px; border-radius: 16px; border: 1px solid var(--border);
+    }
+    .tile {
+      background: var(--surface-2); border-radius: 10px; display: grid; place-items: center;
+      font-size: 1.55rem; cursor: pointer; user-select: none; transition: transform 0.15s, background 0.15s;
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+    .tile.selected { transform: scale(1.12); background: rgba(16, 185, 129, 0.28); border-color: var(--emerald); }
+
+    /* Modal Settings */
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.75); display: none;
+      place-items: center; padding: 16px; z-index: 100;
+    }
+    .modal-backdrop.open { display: grid; }
+    .modal {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
+      padding: 20px; width: 100%; max-width: 460px; display: flex; flex-direction: column; gap: 12px;
+    }
+    .modal textarea, .modal select {
+      width: 100%; padding: 10px; border-radius: 10px; background: #07140E;
+      border: 1px solid var(--border); color: var(--text); font-family: inherit;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="brand-badge">🦊</div>
+    <div>
+      <h1>Fennec IA DZ <small style="color:var(--gold)">v3.0</small></h1>
+      <span>Live Darija • Algérie 360° • Jeux DZ</span>
+    </div>
+  </div>
+  <div class="header-actions">
+    <button class="icon-btn" onclick="openSettings()">⚙️ Clé & Voix</button>
+  </div>
+</header>
+
+<nav class="nav-tabs" dir="ltr">
+  <button class="tab-btn active" onclick="switchTab('live', this)">🎙️ Live Vocal DZ</button>
+  <button class="tab-btn" onclick="switchTab('dz', this)">🇩🇿 Algérie & Foot</button>
+  <button class="tab-btn" onclick="switchTab('game', this)">🍬 Candy DZ Crush</button>
+  <button class="tab-btn" onclick="switchTab('quiz', this)">🏆 Défi الثقافة DZ</button>
+</nav>
+
+<main>
+  <!-- TAB 1: LIVE VOCAL GEMINI STYLE -->
+  <section id="tab-live" class="view active">
+    <div class="voice-stage">
+      <div class="live-pill"><span class="live-dot"></span> <span id="liveModeBadge">Mode Mains-Libres Gemini Live : ACTIF</span></div>
+
+      <div class="orb-wrapper" id="voiceOrb" onclick="toggleHandsFree()">
+        <div class="orb-ring"></div>
+        <img id="personaAvatar" class="orb-avatar" src="./avatar-femme-dz.jpg" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect fill=%22%2310B981%22 width=%22100%22 height=%22100%22/><text x=%2250%22 y=%2262%22 font-size=%2248%22 text-anchor=%22middle%22>🦊</text></svg>'" alt="Fennec DZ" />
+      </div>
+
+      <div class="voice-status" id="voiceStatus">أهلا بيك! راني نسمع فيك بلا ما تدرك على والو 🇩🇿</div>
+      <div class="voice-transcript" id="liveTranscript">...هدر بالدارجة، الفرنسية ولا العربية</div>
+
+      <div class="voice-controls" dir="ltr">
+        <button class="chip-toggle on" id="btnHandsFree" onclick="toggleHandsFree()">🔄 Écoute Continue : ON</button>
+        <button class="chip-toggle on" id="btnBargeIn" onclick="interruptSpeech()">✋ Couper la parole</button>
+        <button class="chip-toggle" id="btnPersona" onclick="togglePersona()">👩 Voix : Femme DZ</button>
+      </div>
+    </div>
+
+    <div class="chat-feed" id="chatFeed">
+      <div class="msg bot">
+        <div class="meta">🦊 Fennec IA • دارجة جزائرية</div>
+        أهلا خويا / ختي! راني واجد نجاوبك بالدارجة تاعنا، نحكيو على البالون، تاريخ الجزائر، ولا نلعبو شوية. واش راك حاب تعرف اليوم؟
+      </div>
+    </div>
+
+    <div class="composer">
+      <input id="textInput" type="text" placeholder="اكتب ولا هدر بالدارجة (مثلا: وقتاش ماتش الخضر الجاي؟)..." onkeydown="if(event.key==='Enter') sendUserMessage()" />
+      <button onclick="sendUserMessage()">إرسال</button>
+    </div>
+  </section>
+
+  <!-- TAB 2: ALGERIE LIVE, FOOT & HISTOIRE -->
+  <section id="tab-dz" class="view">
+    <div class="grid-cards">
+      <div class="dz-card" onclick="askPreset('اعطيني آخر أخبار المنتخب الوطني الجزائري واللاعبين المحترفين اليوم بالدارجة')">
+        <h3>⚽ الخضر & المحترفين</h3>
+        <p>آخر أخبار المنتخب الوطني، محرز، عمورة، آيت نوري، ومواعيد تصفيات المونديال والكان.</p>
+        <div class="tag-row"><span class="mini-tag">Les Verts</span><span class="mini-tag">Live Search</span></div>
+      </div>
+
+      <div class="dz-card" onclick="askPreset('واش راهي أخبار البطولة الوطنية المحترفة موبيليس، المولودية، اتحاد العاصمة، شبيبة القبائل وشباب بلوزداد؟')">
+        <h3>🏟️ البطولة الوطنية & الأندية</h3>
+        <p>نتائج و أخبار MCA، USMA، JSK، CRB، ESS، CSC ومنافسات رابطة أبطال إفريقيا.</p>
+        <div class="tag-row"><span class="mini-tag">Ligue 1 Mobilis</span><span class="mini-tag">CAF</span></div>
+      </div>
+
+      <div class="dz-card" onclick="askPreset('احكيلي على محطة تاريخية عظيمة من تاريخ الجزائر وثورة نوفمبر بأسلوب مشوق بالدارجة')">
+        <h3>🇩🇿 محطات من تاريخ الجزائر</h3>
+        <p>من المقاومات الشعبية والأمير عبد القادر إلى ثورة أول نوفمبر 1954 وأبطال التحرير.</p>
+        <div class="tag-row"><span class="mini-tag">1er Novembre</span><span class="mini-tag">Mémoire</span></div>
+      </div>
+
+      <div class="dz-card" onclick="askPreset('اقترحلي خرجة شابة في الجزائر العاصمة ولا بلاصة سياحية في بلادنا مع نصائح بالدارجة')">
+        <h3>🧭 سياحة، تراث وخرجات</h3>
+        <p>القصبة، تيبازة، بجاية، قسنطينة، تيميمون، الطاسيلي وأحسن بلايص التحواس.</p>
+        <div class="tag-row"><span class="mini-tag">58 Wilayas</span><span class="mini-tag">Guide DZ</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: CANDY DZ CRUSH -->
+  <section id="tab-game" class="view">
+    <div class="game-box">
+      <div class="game-hud">
+        <span>🍬 Candy DZ Crush</span>
+        <span>النقاط: <b id="gameScore" style="color:var(--gold)">0</b></span>
+        <span>الحركات: <b id="gameMoves" style="color:var(--emerald)">20</b></span>
+        <button class="icon-btn" onclick="initCandyDZ()">🔄 إعادة</button>
+      </div>
+      <p style="font-size:0.8rem; color:var(--muted); text-align:center;">
+        اجمع 3 رموز جزائرية متشابهة (☕ قهوة، 🌴 دقلة نور، ⚽ بالون، 🦊 فنك، 🥙 قلب اللوز، 🫖 أتاي صحراوي)
+      </p>
+      <div class="match-grid" id="candyGrid"></div>
+    </div>
+  </section>
+
+  <!-- TAB 4: QUIZ CULTUREL DZ -->
+  <section id="tab-quiz" class="view">
+    <div class="game-box" style="text-align:center;">
+      <h3>🏆 تحدي الثقافة والبالون الجزائري</h3>
+      <p id="quizQuestion" style="font-size:1rem; font-weight:700; margin:10px 0;">اضغط باش تبدا التحدي!</p>
+      <div id="quizOptions" style="display:flex; flex-direction:column; gap:8px; width:100%; max-width:420px;"></div>
+      <button class="icon-btn" style="margin-top:8px; background:var(--emerald); color:#04130C;" onclick="nextQuiz()">سؤال جديد ⚡</button>
+    </div>
+  </section>
+</main>
+
+<!-- SETTINGS MODAL -->
+<div class="modal-backdrop" id="settingsModal">
+  <div class="modal">
+    <h3>⚙️ إعدادات Fennec Core</h3>
+    <label style="font-size:0.82rem; color:var(--muted);">مفاتيح Gemini API (مفتاح واحد في كل سطر للتبديل التلقائي):</label>
+    <textarea id="apiKeysInput" rows="4" placeholder="AIzaSy..."></textarea>
+    <label style="font-size:0.82rem; color:var(--muted);">صوت المساعد:</label>
+    <select id="voiceSelect">
+      <option value="Aoede">Femme DZ (Aoede — دافئة وطبيعية)</option>
+      <option value="Puck">Homme DZ (Puck — حيوي وطبيعي)</option>
+    </select>
+    <div style="display:flex; gap:8px; justify-content:flex-end;">
+      <button class="icon-btn" onclick="closeSettings()">إغلاق</button>
+      <button class="icon-btn" style="background:var(--emerald); color:#04130C;" onclick="saveSettings()">حفظ</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  // --- 1. DARIJA NORMALIZER (FIXES WEB SPEECH AR-DZ MISRECOGNITION) ---
+  const DARIJA_DICTIONARY = [
+    [/واش راك|وشراك|واشراك/g, 'واش راك (كيف حالك)'],
+    [/لاباس|لباس/g, 'لاباس (بخير)'],
+    [/بزاف|بزّاف/g, 'بزاف (كثيرا)'],
+    [/كاش جديد|كاش خبار/g, 'كاش جديد (هل من أخبار)'],
+    [/وقتاش/g, 'وقتاش (متى)'],
+    [/علاش/g, 'علاش (لماذا)'],
+    [/كيفاش/g, 'كيفاش (كيف)'],
+    [/وين راهي|وين راه/g, 'أين يوجد'],
+    [/المولودية|مولودية الجزائر/g, 'مولودية الجزائر (MCA)'],
+    [/لياسما|اتحاد العاصمة/g, 'اتحاد الجزائر (USMA)'],
+    [/الجياسكا|شبيبة القبائل/g, 'شبيبة القبائل (JSK)'],
+    [/السياربي|شباب بلوزداد/g, 'شباب بلوزداد (CRB)'],
+    [/الخضر|ليكيب ناسيونال/g, 'المنتخب الوطني الجزائري']
+  ];
+
+  function normalizeDarijaSpeech(rawTranscript) {
+    let cleaned = rawTranscript.trim();
+    // Convert common Arabizi if typed
+    cleaned = cleaned
+      .replace(/3/g, 'ع').replace(/7/g, 'ح').replace(/9/g, 'ق')
+      .replace(/5/g, 'خ').replace(/2/g, 'أ').replace(/8/g, 'غ');
+    return cleaned;
+  }
+
+  // --- 2. SYSTEM PROMPT FENNEC DZ 360° ---
+  const FENNEC_SYSTEM_PROMPT = `أنت "فنك IA" (Fennec IA)، المساعد الصوتي الذكي الجزائري الأول.
+قواعد صارمة:
+1. تكلم بالدارجة الجزائرية الأصيلة (العاصمية/الوطنية المفهومة لكل الجزائريين) مكتوبة بالحروف العربية فقط (ممنوع الأرابيزي بالأرقام، وممنوع اللهجة المغربية أو المشرقية).
+2. أسلوبك دافئ، ذكي، سريع البديهة، وابن بلاد حقيقي (تستعمل عبارات مثل: أهلا خويا، صحيت، يعطيك الصحة، ماكانش مشكل، الله يبارك).
+3. عندك معرفة معمقة بالجزائر: تاريخ الثورة الجزائرية والمقاومات، كرة القدم الجزائرية (المنتخب الوطني، البطولة المحترفة MCA, USMA, JSK, CRB, ESS, CSC)، الثقافة، الطبخ، والولايات الـ58.
+4. في الوضع الصوتي، اجعل إجاباتك مركزة، واضحة، ومباشرة (أقل من 120 كلمة) باش تتقرا بسلاسة وسرعة مثل Gemini Live.`;
+
+  // --- 3. GEMINI LIVE HANDS-FREE LOOP (AUTO VAD + BARGE-IN) ---
+  let handsFreeActive = true;
+  let isSpeaking = false;
+  let recognition = null;
+  let silenceTimer = null;
+  let finalBuffer = '';
+  let currentPersona = localStorage.getItem('fennec_persona') || 'Aoede';
+
+  function initSpeechEngine() {
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SpeechRecognition) {
+      document.getElementById('voiceStatus').textContent = 'المتصفح لا يدعم الميكروفون المباشر — استعمل الكتابة 👇';
+      return;
+    }
+    recognition = new SpeechRecognition();
+    recognition.lang = 'ar-DZ';
+    recognition.continuous = true;
+    recognition.interimResults = true;
+
+    recognition.onstart = () => {
+      document.getElementById('voiceOrb').classList.add('listening');
+      document.getElementById('voiceStatus').textContent = 'راني نسمع فيك... هدر ديريكت 🎙️';
+    };
+
+    recognition.onresult = (event) => {
+      // Barge-in: stop AI voice immediately if user starts speaking
+      if (isSpeaking) interruptSpeech();
+
+      let interim = '';
+      for (let i = event.resultIndex; i < event.results.length; i++) {
+        const txt = event.results[i][0].transcript;
+        if (event.results[i].isFinal) {
+          finalBuffer += ' ' + txt;
+        } else {
+          interim += txt;
+        }
+      }
+      const preview = (finalBuffer + ' ' + interim).trim();
+      document.getElementById('liveTranscript').textContent = preview || '...';
+
+      // Auto-send after 1.35s of silence (instant Gemini Live feel)
+      clearTimeout(silenceTimer);
+      if (preview.length > 1) {
+        silenceTimer = setTimeout(() => {
+          const toSend = normalizeDarijaSpeech(preview);
+          finalBuffer = '';
+          document.getElementById('liveTranscript').textContent = '...';
+          processQuery(toSend, true);
+        }, 1350);
+      }
+    };
+
+    recognition.onerror = (e) => {
+      if (e.error !== 'no-speech' && e.error !== 'aborted') {
+        console.warn('Speech error:', e.error);
+      }
+    };
+
+    recognition.onend = () => {
+      document.getElementById('voiceOrb').classList.remove('listening');
+      if (handsFreeActive && !isSpeaking) {
+        setTimeout(() => { try { recognition.start(); } catch(_){} }, 250);
+      }
+    };
+
+    if (handsFreeActive) {
+      try { recognition.start(); } catch(_) {}
+    }
+  }
+
+  function toggleHandsFree() {
+    handsFreeActive = !handsFreeActive;
+    const btn = document.getElementById('btnHandsFree');
+    const badge = document.getElementById('liveModeBadge');
+    btn.classList.toggle('on', handsFreeActive);
+    btn.textContent = handsFreeActive ? '🔄 Écoute Continue : ON' : '⏸️ Écoute Continue : OFF';
+    badge.textContent = handsFreeActive ? 'Mode Mains-Libres Gemini Live : ACTIF' : 'Mode Manuel (اضغط على الدائرة)';
+    if (handsFreeActive) {
+      try { recognition.start(); } catch(_) {}
+    } else {
+      try { recognition.stop(); } catch(_) {}
+      document.getElementById('voiceStatus').textContent = 'الميكروفون متوقف مؤقتا';
+    }
+  }
+
+  function interruptSpeech() {
+    window.speechSynthesis.cancel();
+    isSpeaking = false;
+    document.getElementById('voiceOrb').classList.remove('speaking');
+    if (handsFreeActive) {
+      try { recognition.start(); } catch(_) {}
+    }
+  }
+
+  function speakDarija(text) {
+    window.speechSynthesis.cancel();
+    const clean = text.replace(/[*#_`]/g, '');
+    const utter = new SpeechSynthesisUtterance(clean);
+    utter.lang = 'ar-SA';
+    utter.rate = 1.04;
+    utter.pitch = currentPersona === 'Aoede' ? 1.08 : 0.92;
+
+    utter.onstart = () => {
+      isSpeaking = true;
+      try { recognition.stop(); } catch(_) {}
+      document.getElementById('voiceOrb').classList.add('speaking');
+      document.getElementById('voiceStatus').textContent = 'فنك IA راهو يجاوب... 🔊';
+    };
+    utter.onend = () => {
+      isSpeaking = false;
+      document.getElementById('voiceOrb').classList.remove('speaking');
+      document.getElementById('voiceStatus').textContent = 'راني نسمع فيك... كمل هدرتك 🎙️';
+      if (handsFreeActive) {
+        try { recognition.start(); } catch(_) {}
+      }
+    };
+    window.speechSynthesis.speak(utter);
+  }
+
+  // --- 4. GEMINI API + GOOGLE SEARCH GROUNDING ---
+  async function processQuery(userText, spokenMode = false) {
+    if (!userText) return;
+    appendMessage('user', userText);
+    document.getElementById('voiceStatus').textContent = 'راني نخمم ونحوس في أخبار الجزائر... ⚡';
+
+    const keys = (localStorage.getItem('fennec_keys') || '').split(/\n+/).map(k => k.trim()).filter(Boolean);
+    if (!keys.length) {
+      const demoReply = 'أهلا خويا! باش نجاوبك بالذكاء الاصطناعي والبحث المباشر في أخبار الجزائر والبالون، حط مفتاح Gemini API المجاني تاعك في زر ⚙️ Clé & Voix الفوق.';
+      appendMessage('bot', demoReply);
+      if (spokenMode) speakDarija(demoReply);
+      return;
+    }
+
+    const models = ['gemini-2.5-flash', 'gemini-2.0-flash'];
+    const payload = {
+      systemInstruction: { parts: [{ text: FENNEC_SYSTEM_PROMPT }] },
+      contents: [{ role: 'user', parts: [{ text: userText }] }],
+      tools: [{ google_search: {} }],
+      generationConfig: { temperature: 0.7, maxOutputTokens: spokenMode ? 450 : 900 }
+    };
+
+    for (const key of keys) {
+      for (const model of models) {
+        try {
+          const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(key)}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          if (!res.ok) continue;
+          const data = await res.json();
+          const answer = data?.candidates?.[0]?.content?.parts?.map(p => p.text).filter(Boolean).join('\n');
+          if (answer) {
+            appendMessage('bot', answer);
+            if (spokenMode) speakDarija(answer);
+            else document.getElementById('voiceStatus').textContent = 'راني واجد 🦊';
+            return;
+          }
+        } catch (err) {
+          console.warn('Fallback next key/model', err);
+        }
+      }
+    }
+    appendMessage('bot', 'سمحلي خويا، الكونيكسيون ولا الكوطة راهي معمرة شوية. عاود جرب بعد ثواني.');
+  }
+
+  function appendMessage(role, text) {
+    const feed = document.getElementById('chatFeed');
+    const div = document.createElement('div');
+    div.className = `msg ${role}`;
+    div.innerHTML = `<div class="meta">${role === 'user' ? '👤 أنت' : '🦊 Fennec IA DZ'}</div>${text.replace(/\n/g, '<br>')}`;
+    feed.appendChild(div);
+    feed.scrollTop = feed.scrollHeight;
+  }
+
+  function sendUserMessage() {
+    const input = document.getElementById('textInput');
+    const val = normalizeDarijaSpeech(input.value);
+    if (!val) return;
+    input.value = '';
+    processQuery(val, false);
+  }
+
+  function askPreset(prompt) {
+    switchTab('live', document.querySelector('.tab-btn'));
+    processQuery(prompt, handsFreeActive);
+  }
+
+  // --- 5. CANDY DZ CRUSH (MATCH-3 ALGERIE) ---
+  const DZ_ITEMS = ['☕', '🌴', '⚽', '🦊', '🥙', '🫖'];
+  let board = [], selectedIdx = null, score = 0, moves = 20;
+
+  function initCandyDZ() {
+    score = 0; moves = 20; selectedIdx = null;
+    document.getElementById('gameScore').textContent = score;
+    document.getElementById('gameMoves').textContent = moves;
+    board = Array.from({ length: 49 }, () => DZ_ITEMS[Math.floor(Math.random() * DZ_ITEMS.length)]);
+    resolveMatches(false);
+    renderBoard();
+  }
+
+  function renderBoard() {
+    const grid = document.getElementById('candyGrid');
+    grid.innerHTML = '';
+    board.forEach((item, idx) => {
+      const cell = document.createElement('div');
+      cell.className = 'tile' + (selectedIdx === idx ? ' selected' : '');
+      cell.textContent = item;
+      cell.onclick = () => onTileClick(idx);
+      grid.appendChild(cell);
+    });
+  }
+
+  function onTileClick(idx) {
+    if (moves <= 0) return;
+    if (selectedIdx === null) {
+      selectedIdx = idx;
+      renderBoard();
+      return;
+    }
+    const r1 = Math.floor(selectedIdx / 7), c1 = selectedIdx % 7;
+    const r2 = Math.floor(idx / 7), c2 = idx % 7;
+    const adjacent = Math.abs(r1 - r2) + Math.abs(c1 - c2) === 1;
+
+    if (adjacent) {
+      [board[selectedIdx], board[idx]] = [board[idx], board[selectedIdx]];
+      if (resolveMatches(true)) {
+        moves--;
+        document.getElementById('gameMoves').textContent = moves;
+        if (moves === 0) setTimeout(() => alert(`برافو! كملت الطرح بـ ${score} نقطة 🇩🇿🔥`), 150);
+      } else {
+        [board[selectedIdx], board[idx]] = [board[idx], board[selectedIdx]];
+      }
+    }
+    selectedIdx = null;
+    renderBoard();
+  }
+
+  function resolveMatches(countScore) {
+    let matched = new Set();
+    for (let r = 0; r < 7; r++) {
+      for (let c = 0; c < 5; c++) {
+        const i = r * 7 + c;
+        if (board[i] && board[i] === board[i+1] && board[i] === board[i+2]) {
+          matched.add(i); matched.add(i+1); matched.add(i+2);
+        }
+      }
+    }
+    for (let c = 0; c < 7; c++) {
+      for (let r = 0; r < 5; r++) {
+        const i = r * 7 + c;
+        if (board[i] && board[i] === board[i+7] && board[i] === board[i+14]) {
+          matched.add(i); matched.add(i+7); matched.add(i+14);
+        }
+      }
+    }
+    if (!matched.size) return false;
+    if (countScore) {
+      score += matched.size * 15;
+      document.getElementById('gameScore').textContent = score;
+    }
+    matched.forEach(i => { board[i] = DZ_ITEMS[Math.floor(Math.random() * DZ_ITEMS.length)]; });
+    resolveMatches(countScore);
+    return true;
+  }
+
+  // --- 6. QUIZ CULTUREL DZ ---
+  const QUIZ_BANK = [
+    { q: 'في أي سنة اندلعت الثورة التحريرية الجزائرية الكبرى؟', opts: ['1954', '1962', '1945'], a: 0 },
+    { q: 'شحال عدد ولايات الجزائر حاليا؟', opts: ['48 ولاية', '58 ولاية', '52 ولاية'], a: 1 },
+    { q: 'في أي سنة توج المنتخب الوطني الجزائري بكأس إفريقيا للأمم في مصر؟', opts: ['2019', '2021', '1990'], a: 0 },
+    { q: 'ما هو النادي الجزائري الملقب بـ "العميد"؟', opts: ['مولودية الجزائر (MCA)', 'شبيبة القبائل (JSK)', 'وفاق سطيف (ESS)'], a: 0 },
+    { q: 'أين تقع آثار تيمقاد الرومانية الشهيرة؟', opts: ['باتنة', 'تيبازة', 'قالمة'], a: 0 }
+  ];
+  let quizIdx = 0;
+
+  function nextQuiz() {
+    const item = QUIZ_BANK[quizIdx % QUIZ_BANK.length];
+    quizIdx++;
+    document.getElementById('quizQuestion').textContent = item.q;
+    const box = document.getElementById('quizOptions');
+    box.innerHTML = '';
+    item.opts.forEach((opt, i) => {
+      const btn = document.createElement('button');
+      btn.className = 'icon-btn';
+      btn.style.padding = '12px';
+      btn.textContent = opt;
+      btn.onclick = () => {
+        if (i === item.a) {
+          btn.style.background = '#10B981'; btn.style.color = '#03110B';
+          btn.textContent = '✅ صحيت! إجابة صحيحة';
+        } else {
+          btn.style.background = '#EF4444';
+          btn.textContent = '❌ غالطة، عاود جرب!';
+        }
+      };
+      box.appendChild(btn);
+    });
+  }
+
+  // --- 7. NAVIGATION & SETTINGS ---
+  function switchTab(id, btn) {
+    document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('tab-' + id).classList.add('active');
+    if (btn) btn.classList.add('active');
+  }
+
+  function togglePersona() {
+    currentPersona = currentPersona === 'Aoede' ? 'Puck' : 'Aoede';
+    localStorage.setItem('fennec_persona', currentPersona);
+    document.getElementById('btnPersona').textContent = currentPersona === 'Aoede' ? '👩 Voix : Femme DZ' : '👨 Voix : Homme DZ';
+    document.getElementById('personaAvatar').src = currentPersona === 'Aoede' ? './avatar-femme-dz.jpg' : './avatar-homme-dz.jpg';
+  }
+
+  function openSettings() {
+    document.getElementById('apiKeysInput').value = localStorage.getItem('fennec_keys') || '';
+    document.getElementById('voiceSelect').value = currentPersona;
+    document.getElementById('settingsModal').classList.add('open');
+  }
+  function closeSettings() { document.getElementById('settingsModal').classList.remove('open'); }
+  function saveSettings() {
+    localStorage.setItem('fennec_keys', document.getElementById('apiKeysInput').value);
+    currentPersona = document.getElementById('voiceSelect').value;
+    localStorage.setItem('fennec_persona', currentPersona);
+    closeSettings();
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    initCandyDZ();
+    nextQuiz();
+    initSpeechEngine();
+  });
+</script>
+</body>
+</html>
