@@ -3,199 +3,332 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#06100C" />
-  <title>Fennec IA DZ v3.1 — الذكاء الاصطناعي الجزائري المباشر</title>
+  <meta name="theme-color" content="#04110C" />
+  <title>Fennec IA DZ v5.0 — الذكاء الاصطناعي الجزائري & Candy DZ Saga</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" href="./icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=HuDr-uBxYehC5NNrrNeZKUgjgo9WzTlxvsXbSsMp2VqEwKFcS6es0E8EOashWLI8A-UQ2FM9MD7Jg7KlzOvK8T3ECN7MDm2yZD2DUQ8d-S1KBWfJjvsEeasnG-nJFjpk9k0A57LqG3WXA2cM3yjaDHbNBHiXbIPrNOBL42lW4o6l4Glf-yofj-K0sx_1kMZrP6unhj24FmpNQXnHgpNGd0dhVXXT35pYI_nnqYBOZ6ul18raQkjKd16ic77jLWZK9h6vca_8udoRo_DJlat72zK-AdY-_UGr14MWG3wvvBu48oMr8yQ6cRoEDstChw49" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://me.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pCak5tUXlOakJrTXpFeU9EVXhaakExTURBd05qWXhZMlV5WTJFNVl6ZGlNekEwWVRRMFkySTFObVF3WlRFMlpEWVNDeElIRU4tM2tvbkhIeGdCJmZpbGVuYW1lPWluZGV4Lmh0bWwmb3BpPTEwMzEzNTA1MA"/><style>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800;900&family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@700;800&display=swap" rel="stylesheet" />
+  <script type="text/javascript" src="https://me.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=DSD0iLy72yDO4FzQE4tDTibozLKNAbmCZiybSPKO00RayOf4LppS8TUjlG0aJMvGxbRgghcfypVfq850sY0ll4YSzpUifvH-b3JfuLZcF3Awbn9JXCVQ8s8nJ6B7LIm5pCHoSWuTwyDbcbo0aR6zL8IAF23t8h3w70-0TjcokhK8RM22jspgO-JExYb0zfo614EFQbn9vHfA246ECFJ-AC6bQhI4gTFdYbs5OUFSbIRXBJqXjV8ZJNF2auMFs4HYkwzJUKLTanxHOH8X3RYGeJcXSPILTQsY64JkqyEYw2XGz1tCGFt-AUOdn8iZIt97" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://me.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pCallqVmtPR0UzTUdGbVpHRXhOemd3TURBd05qWXhZMlU0TldVd09UUmhOakF5TWpjNU1UWTVPR1V4WlRCbU9XUVNDeElIRU4tM2tvbkhIeGdCJmZpbGVuYW1lPWluZGV4LXY1LjAuaHRtbCZvcGk9MTAzMTM1MDUw"/><style>
     :root {
-      --bg: #06100C;
-      --surface: #0D1D16;
-      --surface-2: #13281F;
-      --border: rgba(16, 185, 129, 0.24);
-      --emerald: #10B981;
-      --emerald-glow: rgba(16, 185, 129, 0.35);
-      --gold: #F59E0B;
-      --crimson: #EF4444;
-      --text: #F0FDF4;
-      --muted: #94A3B8;
+      --bg: #090D0B;
+      --glass: rgba(10, 20, 16, 0.74);
+      --glass-strong: rgba(8, 16, 13, 0.88);
+      --border: rgba(234, 179, 8, 0.42);
+      --border-emerald: rgba(16, 185, 129, 0.42);
+      --emerald: #059669;
+      --emerald-bright: #34D399;
+      --gold: #D97706;
+      --gold-bright: #FDE047;
+      --crimson: #C81E3A;
+      --crimson-bright: #F43F5E;
+      --crimson-glow: rgba(200, 30, 58, 0.45);
+      --gold-glow: rgba(234, 179, 8, 0.35);
+      --text: #FEFCE8;
+      --muted: #D6D3D1;
+      --zellige-svg: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23FDE047' stroke-opacity='0.09' stroke-width='1'%3E%3Cpath d='M30 0 L60 30 L30 60 L0 30 Z'/%3E%3Cpath d='M15 15 L45 15 L45 45 L15 45 Z'/%3E%3Ccircle cx='30' cy='30' r='6'/%3E%3C/g%3E%3C/svg%3E");
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     body {
-      font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
-      background: radial-gradient(circle at top right, #0B261B 0%, var(--bg) 55%);
+      font-family: 'Cairo', 'Amiri', serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(234, 179, 8, 0.16), transparent 45%),
+        radial-gradient(circle at 88% 82%, rgba(200, 30, 58, 0.18), transparent 40%),
+        linear-gradient(180deg, rgba(8, 14, 11, 0.32) 0%, rgba(9, 15, 12, 0.68) 52%, rgba(7, 11, 9, 0.90) 100%),
+        url('./bg-fennec-dz.jpg');
+      background-size: cover;
+      background-position: center center;
+      background-attachment: fixed;
       color: var(--text);
       min-height: 100dvh;
       display: flex;
       flex-direction: column;
       overflow-x: hidden;
     }
-    header {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 12px 16px; background: rgba(6, 16, 12, 0.88);
-      backdrop-filter: blur(12px); border-bottom: 1px solid var(--border);
-      position: sticky; top: 0; z-index: 50;
-    }
-    .brand { display: flex; align-items: center; gap: 10px; }
-    .brand-badge {
-      width: 38px; height: 38px; border-radius: 12px;
-      background: linear-gradient(135deg, var(--emerald), #059669);
-      display: grid; place-items: center; font-size: 20px;
-      box-shadow: 0 0 16px var(--emerald-glow);
-    }
-    .brand h1 { font-size: 1.02rem; font-weight: 800; }
-    .brand span { font-size: 0.71rem; color: var(--emerald); display: block; font-weight: 600; }
-    .header-actions { display: flex; gap: 6px; align-items: center; }
-    .icon-btn {
-      background: var(--surface); border: 1px solid var(--border); color: var(--text);
-      padding: 7px 11px; border-radius: 10px; cursor: pointer; font-size: 0.8rem; font-weight: 700;
-      transition: all 0.18s; font-family: inherit;
-    }
-    .icon-btn:hover { border-color: var(--emerald); background: var(--surface-2); }
 
+    header {
+      position: sticky; top: 0; z-index: 50;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 12px 20px;
+      background: rgba(4, 15, 11, 0.72);
+      backdrop-filter: blur(18px);
+      border-bottom: 2px solid transparent;
+      border-image: linear-gradient(90deg, var(--emerald), var(--gold-bright), var(--crimson)) 1;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-logo {
+      width: 44px; height: 44px; border-radius: 14px;
+      background: linear-gradient(135deg, var(--emerald) 0%, var(--crimson) 55%, var(--gold) 100%);
+      display: grid; place-items: center; font-size: 24px;
+      box-shadow: 0 0 22px rgba(16, 185, 129, 0.45), inset 0 1px 1px rgba(255,255,255,0.4);
+      border: 1px solid rgba(252, 211, 77, 0.5);
+    }
+    .brand h1 {
+      font-size: 1.15rem; font-weight: 900;
+      background: linear-gradient(90deg, #FFFFFF, var(--gold-bright));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .brand span { font-size: 0.72rem; color: var(--emerald-bright); display: block; font-weight: 700; }
+    .header-actions { display: flex; gap: 8px; align-items: center; }
+    .btn-glass {
+      background: rgba(10, 30, 22, 0.75); border: 1px solid var(--border-emerald);
+      color: var(--text); padding: 8px 13px; border-radius: 12px; cursor: pointer;
+      font-size: 0.8rem; font-weight: 700; font-family: inherit;
+      backdrop-filter: blur(10px); transition: all 0.2s;
+    }
+    .btn-glass:hover { border-color: var(--gold-bright); transform: translateY(-1px); }
+
+
+    /* Royal Ornate Heritage Slogan 1 2 3 VIVA L'ALGERIE */
+    .neon-banner {
+      text-align: center;
+      padding: 10px 14px 2px;
+      position: relative;
+      z-index: 20;
+    }
+    .neon-slogan {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Cinzel Decorative', 'Cinzel', serif;
+      font-size: clamp(1.12rem, 3.8vw, 1.85rem);
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      color: var(--gold-bright);
+      text-shadow: 0 2px 12px rgba(0,0,0,0.85), 0 0 18px var(--gold-glow);
+      padding: 4px 18px;
+      border-bottom: 1px solid rgba(253, 224, 71, 0.35);
+    }
+    .neon-slogan .n-green {
+      color: var(--emerald-bright);
+      text-shadow: 0 2px 10px rgba(0,0,0,0.85), 0 0 14px rgba(16, 185, 129, 0.55);
+    }
+    .neon-slogan .n-red {
+      color: var(--crimson-bright);
+      text-shadow: 0 2px 10px rgba(0,0,0,0.85), 0 0 16px var(--crimson-glow);
+    }
+
+    .nav-wrap { display: flex; justify-content: center; padding: 12px 14px 4px; position: relative; z-index: 20; }
     .nav-tabs {
-      display: flex; gap: 6px; padding: 10px 14px; overflow-x: auto;
-      background: rgba(13, 29, 22, 0.65); border-bottom: 1px solid var(--border);
+      display: flex; gap: 8px; padding: 6px; overflow-x: auto; max-width: 100%;
+      background: var(--glass); backdrop-filter: blur(18px);
+      border: 1px solid var(--border); border-radius: 999px;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.45);
     }
     .tab-btn {
-      flex-shrink: 0; padding: 8px 14px; border-radius: 999px;
-      border: 1px solid var(--border); background: var(--surface);
-      color: var(--muted); font-size: 0.81rem; font-weight: 700; cursor: pointer;
-      transition: all 0.2s; display: flex; align-items: center; gap: 6px;
+      flex-shrink: 0; padding: 9px 16px; border-radius: 999px; border: none;
+      background: transparent; color: var(--muted);
+      font-size: 0.84rem; font-weight: 800; cursor: pointer; font-family: inherit;
+      transition: all 0.22s; display: flex; align-items: center; gap: 6px;
     }
     .tab-btn.active {
-      background: linear-gradient(135deg, var(--emerald), #059669);
-      color: #03110B; border-color: transparent; box-shadow: 0 4px 14px var(--emerald-glow);
+      background: linear-gradient(135deg, var(--emerald) 0%, var(--crimson) 62%, var(--gold) 100%);
+      color: #FFFFFF; text-shadow: 0 1px 4px rgba(0,0,0,0.45);
+      box-shadow: 0 4px 20px var(--crimson-glow);
     }
 
-    main { flex: 1; display: flex; flex-direction: column; max-width: 920px; width: 100%; margin: 0 auto; padding: 12px; }
-    .view { display: none; flex-direction: column; flex: 1; gap: 12px; }
+    main {
+      position: relative; z-index: 10; flex: 1; display: flex; flex-direction: column;
+      max-width: 920px; width: 100%; margin: 0 auto; padding: 12px 14px 24px;
+    }
+    .view { display: none; flex-direction: column; flex: 1; gap: 14px; animation: fadeIn 0.28s ease; }
     .view.active { display: flex; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
 
-    /* Voice Stage */
+    /* VOICE STAGE */
     .voice-stage {
-      background: linear-gradient(180deg, var(--surface) 0%, #091711 100%);
-      border: 1px solid var(--border); border-radius: 22px; padding: 18px;
-      display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px;
+      background: var(--glass); background-image: var(--zellige-svg); backdrop-filter: blur(18px);
+      border: 1.5px solid var(--border); border-radius: 26px; padding: 22px 18px;
+      display: flex; flex-direction: column; align-items: center; text-align: center; gap: 13px;
+      box-shadow: 0 18px 45px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.12);
     }
     .live-pill {
-      display: inline-flex; align-items: center; gap: 6px; font-size: 0.74rem; font-weight: 700;
-      padding: 4px 12px; border-radius: 999px; background: rgba(16, 185, 129, 0.14); color: var(--emerald);
-      border: 1px solid rgba(16, 185, 129, 0.35);
+      display: inline-flex; align-items: center; gap: 8px; font-size: 0.76rem; font-weight: 800;
+      padding: 5px 14px; border-radius: 999px;
+      background: rgba(225, 29, 72, 0.18); color: #FFE4E6;
+      border: 1px solid rgba(251, 113, 133, 0.5);
+      box-shadow: 0 0 14px rgba(225, 29, 72, 0.25);
     }
-    .live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--emerald); animation: pulse 1.4s infinite; }
-    @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.4); opacity: 0.45; } }
+    .live-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--crimson-bright); box-shadow: 0 0 8px var(--crimson); animation: pulse 1.3s infinite; }
+    @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.45); opacity: 0.45; } }
 
-    .orb-wrapper {
-      position: relative; width: 122px; height: 122px; display: grid; place-items: center; cursor: pointer;
-    }
+    .orb-wrapper { position: relative; width: 142px; height: 142px; display: grid; place-items: center; cursor: pointer; }
     .orb-ring {
       position: absolute; inset: 0; border-radius: 50%;
-      background: conic-gradient(from 0deg, var(--emerald), var(--gold), var(--crimson), var(--emerald));
-      filter: blur(8px); opacity: 0.55; transition: transform 0.2s, opacity 0.2s;
+      background: conic-gradient(from 0deg, var(--emerald-bright), var(--gold-bright), var(--crimson), var(--emerald-bright));
+      filter: blur(10px); opacity: 0.65; transition: transform 0.22s, opacity 0.22s;
     }
-    .orb-wrapper.listening .orb-ring { animation: spin 3s linear infinite; opacity: 0.95; transform: scale(1.08); }
-    .orb-wrapper.speaking .orb-ring { animation: spin 1.4s linear infinite; opacity: 1; transform: scale(1.15); }
+    .orb-wrapper.listening .orb-ring { animation: spin 2.8s linear infinite; opacity: 1; transform: scale(1.09); }
+    .orb-wrapper.speaking .orb-ring { animation: spin 1.2s linear infinite; opacity: 1; transform: scale(1.16); }
     @keyframes spin { to { transform: rotate(360deg); } }
-
     .orb-avatar {
-      position: relative; width: 106px; height: 106px; border-radius: 50%; object-fit: cover;
-      border: 3px solid #06100C; z-index: 2; background: var(--surface-2);
+      position: relative; width: 122px; height: 122px; border-radius: 50%; object-fit: cover;
+      border: 3px solid var(--gold-bright); z-index: 2; background: #071D14;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.6);
     }
-    .voice-status { font-size: 0.94rem; font-weight: 700; color: var(--text); }
-    .voice-transcript {
-      font-size: 0.85rem; color: var(--gold); min-height: 22px; max-width: 620px;
-      font-family: 'Cairo', sans-serif; font-weight: 600;
-    }
-    .voice-controls { display: flex; flex-wrap: wrap; gap: 7px; justify-content: center; }
+    .voice-status { font-size: 1.02rem; font-weight: 800; color: #FFFFFF; text-shadow: 0 2px 10px rgba(0,0,0,0.6); }
+    .voice-transcript { font-size: 0.88rem; color: var(--gold-bright); min-height: 24px; max-width: 640px; font-weight: 700; }
+    .voice-controls { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
     .chip-toggle {
-      padding: 6px 11px; border-radius: 999px; font-size: 0.76rem; font-weight: 700;
-      border: 1px solid var(--border); background: var(--surface-2); color: var(--text); cursor: pointer;
+      padding: 7px 13px; border-radius: 999px; font-size: 0.78rem; font-weight: 700;
+      border: 1px solid rgba(255,255,255,0.16); background: rgba(6, 22, 16, 0.78);
+      color: var(--text); cursor: pointer; font-family: inherit; transition: all 0.18s;
     }
-    .chip-toggle.on { background: rgba(16, 185, 129, 0.2); border-color: var(--emerald); color: var(--emerald); }
-    .chip-toggle.gold { background: rgba(245, 158, 11, 0.18); border-color: var(--gold); color: var(--gold); }
+    .chip-toggle.on { background: rgba(16, 185, 129, 0.24); border-color: var(--emerald-bright); color: var(--emerald-bright); }
+    .chip-toggle.gold { background: rgba(245, 158, 11, 0.22); border-color: var(--gold-bright); color: var(--gold-bright); }
 
-    /* Chat */
     .chat-feed {
-      flex: 1; min-height: 210px; max-height: 360px; overflow-y: auto;
-      display: flex; flex-direction: column; gap: 10px; padding: 12px;
-      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+      flex: 1; min-height: 200px; max-height: 340px; overflow-y: auto;
+      display: flex; flex-direction: column; gap: 10px; padding: 14px;
+      background: var(--glass-strong); backdrop-filter: blur(18px);
+      border: 1px solid var(--border-emerald); border-radius: 22px;
     }
-    .msg {
-      max-width: 86%; padding: 10px 14px; border-radius: 14px; font-size: 0.9rem; line-height: 1.58;
-      font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
-    }
-    .msg.user { align-self: flex-start; background: #173629; border: 1px solid rgba(16,185,129,0.3); }
-    .msg.bot { align-self: flex-end; background: var(--surface-2); border: 1px solid rgba(255,255,255,0.08); }
-    .msg .meta { font-size: 0.7rem; color: var(--emerald); margin-bottom: 4px; font-weight: 700; }
+    .msg { max-width: 85%; padding: 11px 15px; border-radius: 16px; font-size: 0.92rem; line-height: 1.6; }
+    .msg.user { align-self: flex-start; background: linear-gradient(135deg, #0F3A2A, #164E38); border: 1px solid rgba(52,211,153,0.4); }
+    .msg.bot { align-self: flex-end; background: rgba(18, 38, 30, 0.92); border: 1px solid rgba(245,158,11,0.28); }
+    .msg .meta { font-size: 0.72rem; color: var(--gold-bright); margin-bottom: 4px; font-weight: 800; }
 
     .composer { display: flex; gap: 8px; }
     .composer input {
-      flex: 1; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--border);
-      background: var(--surface); color: var(--text); font-size: 0.9rem; font-family: 'Cairo', sans-serif;
+      flex: 1; padding: 13px 16px; border-radius: 16px; border: 1px solid var(--border);
+      background: var(--glass-strong); backdrop-filter: blur(14px);
+      color: var(--text); font-size: 0.94rem; font-family: inherit;
     }
     .composer button {
-      padding: 0 18px; border-radius: 14px; border: none;
-      background: var(--emerald); color: #04130C; font-weight: 800; cursor: pointer; font-family: 'Cairo', sans-serif;
+      padding: 0 22px; border-radius: 16px; border: none;
+      background: linear-gradient(135deg, var(--crimson), var(--gold));
+      color: #FFFFFF; font-weight: 900; font-size: 0.92rem; cursor: pointer; font-family: inherit;
+      box-shadow: 0 4px 16px var(--crimson-glow);
     }
 
-    /* Cards Algérie 360 */
-    .grid-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 11px; }
+    /* ALGERIE 360 */
+    .grid-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
     .dz-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 14px;
-      display: flex; flex-direction: column; gap: 7px; cursor: pointer; transition: transform 0.16s, border-color 0.16s;
+      background: var(--glass-strong); background-image: var(--zellige-svg); backdrop-filter: blur(16px);
+      border: 1.5px solid var(--border); border-radius: 20px; padding: 16px;
+      display: flex; flex-direction: column; gap: 8px; cursor: pointer;
+      transition: transform 0.2s, border-color 0.2s;
     }
-    .dz-card:hover { transform: translateY(-2px); border-color: var(--emerald); }
-    .dz-card h3 { font-size: 0.94rem; font-weight: 800; display: flex; align-items: center; gap: 7px; }
-    .dz-card p { font-size: 0.8rem; color: var(--muted); line-height: 1.45; }
-    .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 3px; }
+    .dz-card:hover { transform: translateY(-3px); border-color: var(--crimson-bright); box-shadow: 0 10px 28px rgba(225, 29, 72, 0.22); }
+    .dz-card h3 { font-size: 0.98rem; font-weight: 900; color: var(--gold-bright); }
+    .dz-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.5; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
     .mini-tag {
-      font-size: 0.7rem; padding: 2px 8px; border-radius: 999px;
-      background: rgba(245, 158, 11, 0.14); color: var(--gold); border: 1px solid rgba(245, 158, 11, 0.3);
+      font-size: 0.7rem; padding: 3px 10px; border-radius: 999px; font-weight: 700;
+      background: rgba(16, 185, 129, 0.16); color: var(--emerald-bright); border: 1px solid rgba(52, 211, 153, 0.35);
     }
 
-    /* Games */
-    .game-box {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 15px;
-      display: flex; flex-direction: column; align-items: center; gap: 11px;
+    /* CANDY DZ SAGA (CLONE STYLE CANDY CRUSH SAGA) */
+    .saga-shell {
+      background: linear-gradient(160deg, rgba(12, 30, 23, 0.88) 0%, rgba(24, 12, 16, 0.92) 100%);
+      background-image: var(--zellige-svg), linear-gradient(160deg, rgba(12, 30, 23, 0.88) 0%, rgba(24, 12, 16, 0.92) 100%);
+      backdrop-filter: blur(20px);
+      border: 2px solid rgba(225, 29, 72, 0.55);
+      border-radius: 28px; padding: 18px;
+      display: flex; flex-direction: column; align-items: center; gap: 14px;
+      box-shadow: 0 22px 55px rgba(0,0,0,0.65), inset 0 1px 0 rgba(255,255,255,0.2);
+      position: relative; overflow: hidden;
     }
-    .game-hud {
-      width: 100%; display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center;
-      background: var(--surface-2); padding: 10px 14px; border-radius: 12px; font-weight: 800; font-size: 0.83rem;
+    .saga-top { width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 10px; }
+    .saga-pill {
+      background: linear-gradient(180deg, rgba(255,255,255,0.12), rgba(0,0,0,0.35));
+      border: 1px solid rgba(252, 211, 77, 0.35); border-radius: 16px; padding: 8px 12px; text-align: center;
     }
-    .match-grid {
-      display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px;
-      width: 100%; max-width: 355px; aspect-ratio: 1;
-      background: #07140E; padding: 7px; border-radius: 16px; border: 1px solid var(--border);
+    .saga-pill small { display: block; font-size: 0.7rem; color: var(--muted); font-weight: 700; }
+    .saga-pill b { font-size: 1.15rem; font-weight: 900; color: var(--gold-bright); }
+
+    .star-bar-wrap { width: 100%; max-width: 440px; display: flex; flex-direction: column; gap: 6px; }
+    .star-track {
+      height: 14px; background: rgba(0,0,0,0.45); border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.15); overflow: hidden;
     }
-    .tile {
-      background: var(--surface-2); border-radius: 10px; display: grid; place-items: center;
-      font-size: 1.5rem; cursor: pointer; user-select: none; transition: transform 0.14s, background 0.14s;
-      border: 1px solid rgba(255,255,255,0.05);
+    .star-fill {
+      height: 100%; width: 0%;
+      background: linear-gradient(90deg, #10B981, #E11D48, #F59E0B);
+      border-radius: 999px; transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: 0 0 14px rgba(245, 158, 11, 0.7);
     }
-    .tile.selected { transform: scale(1.12); background: rgba(16, 185, 129, 0.28); border-color: var(--emerald); }
+    .stars-row { display: flex; justify-content: space-between; font-size: 1.05rem; padding: 0 4px; }
+    .star-icon { filter: grayscale(1) opacity(0.35); transition: all 0.35s; }
+    .star-icon.lit { filter: none; transform: scale(1.25); text-shadow: 0 0 12px #FCD34D; }
+
+    .board-frame {
+      position: relative; padding: 10px; border-radius: 22px;
+      background: linear-gradient(145deg, #152E24, #1C0D12);
+      border: 3px solid rgba(252, 211, 77, 0.55);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.65), inset 0 0 24px rgba(16, 185, 129, 0.25);
+      width: 100%; max-width: 440px;
+    }
+    .saga-grid { display: grid; grid-template-columns: repeat(8, 1fr); gap: 5px; width: 100%; aspect-ratio: 1; }
+    .candy-cell {
+      position: relative; border-radius: 12px;
+      background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.08);
+      display: grid; place-items: center; cursor: pointer; user-select: none;
+      transition: transform 0.16s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .candy-cell:hover { transform: scale(1.06); }
+    .candy-cell.selected { transform: scale(1.14); z-index: 5; box-shadow: 0 0 0 3px #FCD34D, 0 0 20px rgba(252, 211, 77, 0.85); }
+    .candy-cell.pop { animation: popOut 0.26s ease forwards; }
+    @keyframes popOut { 0% { transform: scale(1.15); } 60% { transform: scale(1.35); opacity: 0.7; } 100% { transform: scale(0); opacity: 0; } }
+    .candy-cell.drop { animation: dropIn 0.26s cubic-bezier(0.22, 1, 0.36, 1); }
+    @keyframes dropIn { from { transform: translateY(-28px) scale(0.8); opacity: 0.4; } to { transform: translateY(0) scale(1); opacity: 1; } }
+
+    .gem {
+      width: 86%; height: 86%; border-radius: 12px; display: grid; place-items: center;
+      font-size: clamp(1.1rem, 4vw, 1.55rem); position: relative;
+      box-shadow: inset 0 4px 6px rgba(255,255,255,0.45), inset 0 -4px 6px rgba(0,0,0,0.35), 0 4px 8px rgba(0,0,0,0.4);
+    }
+    .gem::after {
+      content: ''; position: absolute; top: 3px; left: 14%; width: 72%; height: 34%;
+      border-radius: 999px; background: linear-gradient(180deg, rgba(255,255,255,0.55), transparent);
+      pointer-events: none;
+    }
+    .g-0 { background: linear-gradient(145deg, #EF4444, #B91C1C); border-radius: 50%; }
+    .g-1 { background: linear-gradient(145deg, #10B981, #047857); border-radius: 14px; }
+    .g-2 { background: linear-gradient(145deg, #F59E0B, #B45309); border-radius: 12px; }
+    .g-3 { background: linear-gradient(145deg, #3B82F6, #1D4ED8); border-radius: 50%; }
+    .g-4 { background: linear-gradient(145deg, #A855F7, #6D28D9); border-radius: 14px; }
+    .g-5 { background: linear-gradient(145deg, #EC4899, #BE185D); border-radius: 12px; }
+
+    .gem.special-h {
+      background-image: repeating-linear-gradient(0deg, rgba(255,255,255,0.42) 0 4px, transparent 4px 9px);
+      box-shadow: 0 0 14px #FCD34D, inset 0 0 8px #FFF;
+    }
+    .gem.special-bomb {
+      background: radial-gradient(circle, #FCD34D 0%, #EF4444 45%, #1E1B4B 100%) !important;
+      border-radius: 50% !important; animation: pulse 0.9s infinite;
+    }
+
+    .combo-banner {
+      position: absolute; top: 44%; left: 50%; transform: translate(-50%, -50%) scale(0.5);
+      pointer-events: none; z-index: 25; opacity: 0;
+      font-size: 1.55rem; font-weight: 900; color: #FCD34D;
+      text-shadow: 0 4px 16px rgba(0,0,0,0.9), 0 0 22px #F59E0B;
+      transition: all 0.35s ease; white-space: nowrap;
+    }
+    .combo-banner.show { opacity: 1; transform: translate(-50%, -65%) scale(1.15); }
+
     .wa-btn {
-      background: #25D366; color: #04130C; border: none; padding: 9px 15px;
-      border-radius: 12px; font-weight: 800; font-size: 0.82rem; cursor: pointer;
-      display: inline-flex; align-items: center; gap: 6px; font-family: 'Cairo', sans-serif;
+      background: linear-gradient(135deg, #25D366, #128C7E); color: #FFFFFF; border: none;
+      padding: 9px 16px; border-radius: 12px; font-weight: 800; font-size: 0.82rem; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px; font-family: inherit;
     }
 
-    /* Modal */
     .modal-backdrop {
-      position: fixed; inset: 0; background: rgba(0,0,0,0.78); display: none;
-      place-items: center; padding: 16px; z-index: 100;
+      position: fixed; inset: 0; background: rgba(0,0,0,0.8); backdrop-filter: blur(8px);
+      display: none; place-items: center; padding: 16px; z-index: 100;
     }
     .modal-backdrop.open { display: grid; }
     .modal {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
-      padding: 18px; width: 100%; max-width: 470px; display: flex; flex-direction: column; gap: 10px;
+      background: #081C15; border: 1px solid var(--border); border-radius: 22px;
+      padding: 20px; width: 100%; max-width: 470px; display: flex; flex-direction: column; gap: 10px;
     }
     .modal input, .modal textarea, .modal select {
-      width: 100%; padding: 9px 11px; border-radius: 10px; background: #07140E;
-      border: 1px solid var(--border); color: var(--text); font-family: inherit; font-size: 0.84rem;
+      width: 100%; padding: 10px 12px; border-radius: 11px; background: #04100B;
+      border: 1px solid var(--border-emerald); color: var(--text); font-family: inherit; font-size: 0.85rem;
     }
   </style>
 </head>
@@ -203,27 +336,33 @@
 
 <header>
   <div class="brand">
-    <div class="brand-badge">🦊</div>
+    <div class="brand-logo">🦊</div>
     <div>
-      <h1>Fennec IA DZ <small style="color:var(--gold)">v3.1</small></h1>
-      <span id="quotaBadge">Live Darija • Algérie 360° • Jeux DZ</span>
+      <h1>Fennec IA DZ <small style="font-size:0.75rem; color:var(--gold-bright)">v5.0</small></h1>
+      <span id="quotaBadge">الذكاء الاصطناعي الجزائري • Live Darija • Candy DZ Saga</span>
     </div>
   </div>
   <div class="header-actions">
-    <button class="icon-btn" id="installBtn" style="display:none;" onclick="installPWA()">📲 تثبيت</button>
-    <button class="icon-btn" onclick="openSettings()">⚙️ الإعدادات</button>
+    <button class="btn-glass" id="installBtn" style="display:none;" onclick="installPWA()">📲 تثبيت</button>
+    <button class="btn-glass" onclick="openSettings()">⚙️ الإعدادات</button>
   </div>
 </header>
 
-<nav class="nav-tabs" dir="ltr">
-  <button class="tab-btn active" id="tabBtnLive" onclick="switchTab('live', this)">🎙️ Live Vocal DZ</button>
-  <button class="tab-btn" onclick="switchTab('dz', this)">🇩🇿 Algérie & Foot</button>
-  <button class="tab-btn" onclick="switchTab('game', this)">🍬 Candy DZ Crush</button>
-  <button class="tab-btn" onclick="switchTab('quiz', this)">🏆 Défi الثقافة DZ</button>
-</nav>
+<div class="neon-banner" dir="ltr">
+  <div class="neon-slogan">✦ 1 · 2 · 3 <span class="n-green">VIVA</span> <span class="n-red">L'ALGÉRIE</span> ✦</div>
+</div>
+
+<div class="nav-wrap">
+  <nav class="nav-tabs" dir="ltr">
+    <button class="tab-btn active" id="tabBtnLive" onclick="switchTab('live', this)">🎙️ Live Vocal DZ</button>
+    <button class="tab-btn" onclick="switchTab('dz', this)">🇩🇿 Algérie & Foot</button>
+    <button class="tab-btn" onclick="switchTab('game', this)">🍬 Candy DZ Saga</button>
+    <button class="tab-btn" onclick="switchTab('quiz', this)">🏆 Défi الثقافة DZ</button>
+  </nav>
+</div>
 
 <main>
-  <!-- TAB 1: GEMINI LIVE HANDS-FREE -->
+  <!-- TAB 1: LIVE VOCAL -->
   <section id="tab-live" class="view active">
     <div class="voice-stage">
       <div class="live-pill"><span class="live-dot"></span> <span id="liveModeBadge">الوضع الصوتي المباشر (بلا ضغط): مفعل</span></div>
@@ -238,7 +377,8 @@
 
       <div class="voice-controls" dir="ltr">
         <button class="chip-toggle on" id="btnHandsFree" onclick="unlockAndToggleHandsFree()">🔄 Live Auto : ON</button>
-        <button class="chip-toggle" id="btnCommentator" onclick="toggleCommentatorMode()">🎙️ Mode Commentateur Foot : OFF</button>
+        <button class="chip-toggle" id="btnMicLang" onclick="toggleMicLang()">🌐 Micro : ar-DZ</button>
+        <button class="chip-toggle" id="btnCommentator" onclick="toggleCommentatorMode()">🎙️ Commentateur Foot : OFF</button>
         <button class="chip-toggle" id="btnPersona" onclick="togglePersona()">👩 Voix : Femme DZ</button>
         <button class="chip-toggle" onclick="interruptSpeech()">✋ Couper</button>
       </div>
@@ -246,70 +386,69 @@
 
     <div class="chat-feed" id="chatFeed">
       <div class="msg bot">
-        <div class="meta">🦊 Fennec IA • دارجة جزائرية</div>
-        مرحبا خويا / ختي! راني نسمع فيك مباشرة كيما Gemini Live. نحكيو بالدارجة على الخضر، المولودية، لياسما، الجياسكا، السياربي، تاريخ الثورة، ولا نلعبو طريح Candy DZ!
+        <div class="meta">🦊 Fennec IA v5.0 • دارجة جزائرية</div>
+        مرحبا خويا / ختي! راني واجد بهوية جزائرية جديدة كليا. هدر معايا ديريكت بالدارجة على الخضر، البطولة الوطنية، تاريخ بلادنا، ولا جرب لعبة Candy DZ Saga الجديدة!
       </div>
     </div>
 
     <div class="composer">
-      <input id="textInput" type="text" placeholder="اكتب ولا هدر بالدارجة (مثلا: شكون ربح آخر ماتش في البطولة؟)..." onkeydown="if(event.key==='Enter') sendUserMessage()" />
+      <input id="textInput" type="text" placeholder="اكتب ولا هدر بالدارجة (مثلا: واش راك؟ شكون ربح آخر ماتش؟)..." onkeydown="if(event.key==='Enter') sendUserMessage()" />
       <button onclick="sendUserMessage()">إرسال</button>
     </div>
   </section>
 
-  <!-- TAB 2: ALGERIE 360, FOOT & HISTOIRE -->
+  <!-- TAB 2: ALGERIE 360 -->
   <section id="tab-dz" class="view">
     <div class="grid-cards">
       <div class="dz-card" onclick="askPreset('اعطيني آخر أخبار المنتخب الوطني الجزائري، ترتيب التصفيات وأخبار محرز وعمورة وآيت نوري اليوم بالدارجة')">
         <h3>⚽ الخضر & المحترفين</h3>
         <p>آخر أخبار ليكيب ناسيونال، النتائج، مواعيد المباريات وأداء اللاعبين الجزائريين في أوروبا والخليج.</p>
-        <div class="tag-row"><span class="mini-tag">Les Verts</span><span class="mini-tag">Recherche Live</span></div>
+        <div class="tag-row"><span class="mini-tag">Les Verts</span><span class="mini-tag">Live Search</span></div>
       </div>
-
       <div class="dz-card" onclick="askPreset('اعطيني آخر نتائج وترتيب البطولة الوطنية المحترفة موبيليس وأخبار MCA و USMA و JSK و CRB و ESS و CSC بالدارجة')">
         <h3>🏟️ البطولة الوطنية & الأندية</h3>
         <p>نتائج، ترتيب وميركاتو مولودية الجزائر، اتحاد العاصمة، شبيبة القبائل، شباب بلوزداد، وفاق سطيف وشباب قسنطينة.</p>
         <div class="tag-row"><span class="mini-tag">Ligue 1 Mobilis</span><span class="mini-tag">CAF</span></div>
       </div>
-
       <div class="dz-card" onclick="activateCommentatorPreset()">
         <h3>🎙️ معلق مباراة جزائري حماسي</h3>
-        <p>اسمع ملخص ولا تعليق ناري على هدف أسطوري للخضر (بلايلي، محرز، عنتر يحيى) بأسلوب معلق جزائري!</p>
+        <p>اسمع تعليق ناري على هدف أسطوري للخضر بأسلوب معلق جزائري!</p>
         <div class="tag-row"><span class="mini-tag">أوووه يا سلام!</span><span class="mini-tag">Viral DZ</span></div>
       </div>
-
       <div class="dz-card" onclick="askPreset('احكيلي قصة بطولية مؤثرة وحقيقية من تاريخ الجزائر وثورة أول نوفمبر 1954 بأسلوب مشوق بالدارجة')">
         <h3>🇩🇿 ملاحم وتاريخ الجزائر</h3>
         <p>محطات خالدة من الأمير عبد القادر وفاطمة نسومر إلى ثورة نوفمبر المجيدة ومؤتمر الصومام.</p>
         <div class="tag-row"><span class="mini-tag">1er Novembre</span><span class="mini-tag">ذاكرة الوطن</span></div>
       </div>
-
-      <div class="dz-card" onclick="askPreset('اعطيني مواقيت الصلاة اليوم في الجزائر العاصمة ووهران وقسنطينة مع حالة الطقس بالدارجة')">
-        <h3>🕌 يوميات المواطن DZ</h3>
-        <p>مواقيت الصلاة، أحوال الطقس عبر الولايات، أفكار طياب جزائري ومعلومات إدارية مفيدة.</p>
-        <div class="tag-row"><span class="mini-tag">حياة يومية</span><span class="mini-tag">58 ولاية</span></div>
-      </div>
-
-      <div class="dz-card" onclick="askPreset('اقترحلي برنامج تحواس هايل في الجزائر هاد الويكاند مع أحسن المأكولات الشعبية في هذيك الولاية بالدارجة')">
-        <h3>🧭 تحواس وتراث الـ58 ولاية</h3>
-        <p>اكتشف القصبة، تيبازة، بجاية، قسنطينة، غرداية، تيميمون وجانت مع نصائح محلية.</p>
-        <div class="tag-row"><span class="mini-tag">Tourisme DZ</span><span class="mini-tag">بنة زمان</span></div>
-      </div>
     </div>
   </section>
 
-  <!-- TAB 3: CANDY DZ CRUSH -->
+  <!-- TAB 3: CANDY DZ SAGA -->
   <section id="tab-game" class="view">
-    <div class="game-box">
-      <div class="game-hud">
-        <span>🍬 Candy DZ</span>
-        <span>النقاط: <b id="gameScore" style="color:var(--gold)">0</b></span>
-        <span>أحسن رقم: <b id="bestScore" style="color:var(--emerald)">0</b></span>
-        <span>الحركات: <b id="gameMoves">20</b></span>
+    <div class="saga-shell">
+      <div class="saga-top">
+        <div class="saga-pill"><small>المستوى</small><b id="sagaLevel">1</b></div>
+        <div class="saga-pill"><small>الهدف</small><b id="sagaTarget">600</b></div>
+        <div class="saga-pill"><small>النقاط</small><b id="gameScore">0</b></div>
+        <div class="saga-pill"><small>الحركات</small><b id="gameMoves" style="color:var(--emerald-bright)">22</b></div>
+      </div>
+
+      <div class="star-bar-wrap">
+        <div class="star-track"><div class="star-fill" id="starFill"></div></div>
+        <div class="stars-row">
+          <span class="star-icon" id="st1">⭐</span>
+          <span class="star-icon" id="st2">⭐</span>
+          <span class="star-icon" id="st3">⭐</span>
+        </div>
+      </div>
+
+      <div class="board-frame">
+        <div class="combo-banner" id="comboBanner">🔥 SWEET DZ!</div>
+        <div class="saga-grid" id="candyGrid"></div>
       </div>
 
       <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center; justify-content:center; width:100%;">
-        <select id="wilayaSelect" onchange="saveWilaya()" style="background:var(--surface-2); color:var(--text); border:1px solid var(--border); padding:6px 10px; border-radius:10px; font-family:'Cairo',sans-serif;">
+        <select id="wilayaSelect" onchange="saveWilaya()" style="background:rgba(6,22,16,0.85); color:var(--text); border:1px solid var(--border); padding:8px 12px; border-radius:12px; font-family:inherit; font-weight:700;">
           <option value="16 - الجزائر العاصمة">📍 16 - الجزائر العاصمة</option>
           <option value="31 - وهران">📍 31 - وهران</option>
           <option value="25 - قسنطينة">📍 25 - قسنطينة</option>
@@ -318,34 +457,23 @@
           <option value="06 - بجاية">📍 06 - بجاية</option>
           <option value="23 - عنابة">📍 23 - عنابة</option>
           <option value="09 - البليدة">📍 09 - البليدة</option>
-          <option value="13 - تلمسان">📍 13 - تلمسان</option>
-          <option value="05 - باتنة">📍 05 - باتنة</option>
-          <option value="47 - غرداية">📍 47 - غرداية</option>
-          <option value="30 - ورقلة">📍 30 - ورقلة</option>
         </select>
-        <button class="icon-btn" onclick="initCandyDZ()">🔄 طرح جديد</button>
+        <button class="btn-glass" onclick="initCandySaga(currentLevel)">🔄 إعادة المستوى</button>
+        <button class="btn-glass" id="btnSound" onclick="toggleGameSound()">🔊 الصوت: ON</button>
         <button class="wa-btn" onclick="shareCandyWhatsApp()">📲 تحدى صحابك WhatsApp</button>
       </div>
-
-      <p style="font-size:0.78rem; color:var(--muted); text-align:center;">
-        بدّل بين زوج رموز متجاورة باش تجمع 3 كيف كيف: ☕ قهوة • 🌴 دقلة نور • ⚽ بالون • 🦊 فنك • 🥙 قلب اللوز • 🫖 أتاي صحراوي
-      </p>
-      <div class="match-grid" id="candyGrid"></div>
     </div>
   </section>
 
-  <!-- TAB 4: QUIZ CULTUREL & FOOT DZ -->
+  <!-- TAB 4: QUIZ -->
   <section id="tab-quiz" class="view">
-    <div class="game-box" style="text-align:center;">
-      <div class="game-hud">
-        <span>🏆 تحدي الثقافة والبالون DZ</span>
-        <span>سلسلة الفوز: <b id="quizStreak" style="color:var(--gold)">0 🔥</b></span>
-      </div>
-      <p id="quizQuestion" style="font-size:1.02rem; font-weight:700; margin:10px 0; font-family:'Cairo',sans-serif;"></p>
+    <div class="saga-shell" style="text-align:center;">
+      <h3 style="color:var(--gold-bright);">🏆 تحدي الثقافة والبالون الجزائري — سلسلة: <span id="quizStreak">0 🔥</span></h3>
+      <p id="quizQuestion" style="font-size:1.05rem; font-weight:800; margin:10px 0;"></p>
       <div id="quizOptions" style="display:flex; flex-direction:column; gap:8px; width:100%; max-width:440px;"></div>
       <div style="display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin-top:8px;">
-        <button class="icon-btn" style="background:var(--emerald); color:#04130C;" onclick="nextQuiz()">سؤال محلي جديد ⚡</button>
-        <button class="icon-btn" onclick="generateLiveAIQuiz()">🤖 سؤال ذكي مباشر من Fennec</button>
+        <button class="btn-glass" style="background:var(--emerald); color:#04130C;" onclick="nextQuiz()">سؤال جديد ⚡</button>
+        <button class="btn-glass" onclick="generateLiveAIQuiz()">🤖 سؤال ذكي من Fennec</button>
         <button class="wa-btn" onclick="shareQuizWhatsApp()">📲 بارطاجي نتيجتك</button>
       </div>
     </div>
@@ -355,489 +483,489 @@
 <!-- SETTINGS MODAL -->
 <div class="modal-backdrop" id="settingsModal">
   <div class="modal">
-    <h3>⚙️ إعدادات Fennec IA v3.1</h3>
-    <label style="font-size:0.8rem; color:var(--muted);">رابط Cloudflare Worker Proxy (مجاني للجمهور بلا مفتاح):</label>
-    <input id="proxyUrlInput" type="url" placeholder="https://fennec-ia-proxy.<ton-sous-domaine>.workers.dev" />
-
-    <label style="font-size:0.8rem; color:var(--muted);">أو مفاتيح Gemini API الخاصة بك (اختياري — مفتاح في كل سطر):</label>
+    <h3 style="color:var(--gold-bright);">⚙️ إعدادات Fennec IA v5.0</h3>
+    <label style="font-size:0.8rem; color:var(--muted);">رابط Cloudflare Worker Proxy:</label>
+    <input id="proxyUrlInput" type="url" />
+    <label style="font-size:0.8rem; color:var(--muted);">مفاتيح Gemini API الخاصة بك (اختياري):</label>
     <textarea id="apiKeysInput" rows="3" placeholder="AIzaSy..."></textarea>
-
     <label style="font-size:0.8rem; color:var(--muted);">صوت المساعد:</label>
     <select id="voiceSelect">
-      <option value="Aoede">Femme DZ (Aoede — دافئة وطبيعية)</option>
-      <option value="Puck">Homme DZ (Puck — حيوي وطبيعي)</option>
+      <option value="Aoede">Femme DZ (Aoede)</option>
+      <option value="Puck">Homme DZ (Puck)</option>
     </select>
-
-    <div style="display:flex; gap:8px; justify-content:flex-end; margin-top:4px;">
-      <button class="icon-btn" onclick="closeSettings()">إغلاق</button>
-      <button class="icon-btn" style="background:var(--emerald); color:#04130C;" onclick="saveSettings()">حفظ التغييرات</button>
+    <div style="display:flex; gap:8px; justify-content:flex-end; margin-top:6px;">
+      <button class="btn-glass" onclick="closeSettings()">إغلاق</button>
+      <button class="btn-glass" style="background:var(--emerald); color:#04130C;" onclick="saveSettings()">حفظ</button>
     </div>
   </div>
 </div>
 
 <script>
-  // Colle ici l'URL de ton Cloudflare Worker une fois déployé pour que tout le public algérien l'utilise sans rien configurer :
   const DEFAULT_PROXY_URL = 'https://fennec-ia-proxy.youcefhamri-579.workers.dev';
 
-  // --- 1. SUPER NORMALISEUR DARIJA & CLUBS DZ (CORRIGE LE MICRO AR-DZ & ARABIZI) ---
+  // --- 1. NORMALISEUR DARIJA (INCLUT FIX ".Where sava" & PHONÉTIQUE EDGE/WINDOWS) ---
   const PHONETIC_FIXES = [
+    [/^\.?where\s+sava\b|where\s+ca\s+va|wesh\s+ca\s+va|wesh\s+sava/gi, 'واش راك لاباس'],
     [/\bwesh\b|\bwach\b/gi, 'واش'],
+    [/\bsava\b|\bça va\b/gi, 'لاباس'],
     [/\bkifach\b|\bkifech\b/gi, 'كيفاش'],
     [/\bwa9tach\b|\bwaktach\b/gi, 'وقتاش'],
     [/\b3lach\b|\balech\b/gi, 'علاش'],
     [/\bch7al\b|\bchhal\b/gi, 'شحال'],
-    [/\bkhouya\b/gi, 'خويا'],
-    [/\bsahbi\b/gi, 'صاحبي'],
     [/\bmca\b|المولوديه|مولوديه/gi, 'مولودية الجزائر MCA'],
     [/\busma\b|لياسما|سوسطارة/gi, 'اتحاد العاصمة USMA'],
-    [/\bjsk\b|الجياسكا|كناري/gi, 'شبيبة القبائل JSK'],
-    [/\bcrb\b|السياربي|العقيبة/gi, 'شباب بلوزداد CRB'],
-    [/\bess\b|سطيف|الكحلة والبيضاء/gi, 'وفاق سطيف ESS'],
+    [/\bjsk\b|الجياسكا/gi, 'شبيبة القبائل JSK'],
+    [/\bcrb\b|السياربي/gi, 'شباب بلوزداد CRB'],
+    [/\bess\b|وفاق سطيف/gi, 'وفاق سطيف ESS'],
     [/\bcsc\b|السنافر/gi, 'شباب قسنطينة CSC'],
     [/وشراك|واشراك/g, 'واش راك'],
     [/كش جديد|كاش خبار/g, 'كاش جديد'],
-    [/ليكيب ناسيونال|ليفير/g, 'المنتخب الوطني الجزائري الخضر']
+    [/ليكيب ناسيونال/g, 'المنتخب الوطني الجزائري الخضر']
   ];
 
   function normalizeDarijaInput(raw) {
     let txt = (raw || '').trim();
-    for (const [regex, rep] of PHONETIC_FIXES) {
-      txt = txt.replace(regex, rep);
-    }
-    // Si le message contient des lettres arabes mélangées à des chiffres Arabizi
+    for (const [regex, rep] of PHONETIC_FIXES) txt = txt.replace(regex, rep);
     if (/[\u0600-\u06FF]/.test(txt)) {
       txt = txt.replace(/3/g, 'ع').replace(/7/g, 'ح').replace(/9/g, 'ق').replace(/5/g, 'خ');
     }
     return txt;
   }
 
-  // --- 2. PROMPTS SYSTÈME (STANDARD DZ + COMMENTATEUR SPORTIF DZ) ---
   let commentatorMode = false;
-
   function buildSystemPrompt() {
     const base = `أنت "فنك IA" (Fennec IA)، المساعد الصوتي الذكي الجزائري الأول.
-قواعد صارمة لا تحيد عنها:
-1. تكلم حصريا بالدارجة الجزائرية الأصيلة المفهومة في كل ولايات الجزائر، مكتوبة بالحروف العربية فقط (ممنوع الأرابيزي بالأرقام، وممنوع اللهجة المغربية أو المشرقية).
-2. حتى لو وصلك نص فيه خطأ إملائي بسيط بسبب الميكروفون، افهم قصد المتكلم الجزائري بذكاء وجاوبه بطلاقة وبأسلوب ابن بلاد دافئ ومحترم (أهلا خويا، صحيت، يعطيك الصحة، الله يبارك، ماكانش مشكل).
-3. أنت خبير في الشأن الجزائري: التاريخ الوطني وثورة أول نوفمبر، كرة القدم الجزائرية (المنتخب الوطني الخضر، البطولة الوطنية المحترفة MCA, USMA, JSK, CRB, ESS, CSC, MCO, JSS)، التراث، الطبخ والولايات الـ58.
-4. اجعل ردودك مركزة وحيوية (بين 40 و110 كلمات في الوضع الصوتي) باش تتقرا فورا وبلا ملل مثل Gemini Live.`;
-
-    if (!commentatorMode) return base;
-    return base + `\n5. وضع معلق المباراة مفعل الآن: جاوب بحماس كبير وطاقة معلق رياضي جزائري شهير (مثل: أوووه يا سلام! جول جول جول! الله الله على الخضر!) خاصة كي تحكي على البالون.`;
+1. تكلم حصريا بالدارجة الجزائرية الأصيلة مكتوبة بالحروف العربية فقط (ممنوع الأرابيزي بالأرقام، وممنوع اللهجة المغربية أو المشرقية).
+2. إذا وصلك نص فيه خطأ من الميكروفون (مثلا كلمات إنجليزية أو فرنسية محرفة مثل Where sava = واش راك)، افهم قصد المتكلم الجزائري فورا وجاوبه بطلاقة وبأسلوب ابن بلاد دافئ.
+3. أنت خبير في الجزائر: التاريخ، الثورة، كرة القدم (الخضر، MCA, USMA, JSK, CRB, ESS, CSC)، التراث والولايات الـ58.
+4. اجعل ردودك مركزة وحيوية (40 إلى 110 كلمات في الوضع الصوتي) مثل Gemini Live.`;
+    return commentatorMode ? base + `\n5. وضع معلق المباراة مفعل: جاوب بحماس معلق رياضي جزائري ناري!` : base;
   }
 
-  // --- 3. MOTEUR VOCAL GEMINI LIVE (CONTINUOUS + VAD 1.2s + BARGE-IN) ---
-  let handsFreeActive = true;
-  let isSpeaking = false;
-  let recognition = null;
-  let silenceTimer = null;
-  let finalBuffer = '';
+  // --- 2. MOTEUR VOCAL GEMINI LIVE ---
+  let handsFreeActive = true, isSpeaking = false, recognition = null, silenceTimer = null, finalBuffer = '';
   let chatHistory = [];
   let currentPersona = localStorage.getItem('fennec_persona') || 'Aoede';
+  let micLang = localStorage.getItem('fennec_mic_lang') || 'ar-DZ';
 
   function initSpeechEngine() {
     const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-    if (!SR) {
-      document.getElementById('voiceStatus').textContent = 'المتصفح لا يدعم الميكروفون المباشر — استعمل الكتابة بالأسفل 👇';
-      return;
-    }
+    if (!SR) return;
+    if (recognition) { try { recognition.stop(); } catch(_){} }
     recognition = new SR();
-    recognition.lang = 'ar-DZ';
+    recognition.lang = micLang;
     recognition.continuous = true;
     recognition.interimResults = true;
-    recognition.maxAlternatives = 3;
+    document.getElementById('btnMicLang').textContent = `🌐 Micro : ${micLang}`;
 
     recognition.onstart = () => {
       document.getElementById('voiceOrb').classList.add('listening');
       document.getElementById('voiceStatus').textContent = 'راني نسمع فيك... هدر ديريكت بالدارجة 🎙️';
     };
-
     recognition.onresult = (event) => {
-      if (isSpeaking) interruptSpeech(); // Barge-in immédiat
-
+      if (isSpeaking) interruptSpeech();
       let interim = '';
       for (let i = event.resultIndex; i < event.results.length; i++) {
-        const bestTranscript = event.results[i][0].transcript;
-        if (event.results[i].isFinal) {
-          finalBuffer += ' ' + bestTranscript;
-        } else {
-          interim += bestTranscript;
-        }
+        const t = event.results[i][0].transcript;
+        if (event.results[i].isFinal) finalBuffer += ' ' + t;
+        else interim += t;
       }
-
       const combined = normalizeDarijaInput((finalBuffer + ' ' + interim).trim());
       document.getElementById('liveTranscript').textContent = combined || '...';
-
       clearTimeout(silenceTimer);
       if (combined.length > 1) {
         silenceTimer = setTimeout(() => {
-          const readyPrompt = normalizeDarijaInput((finalBuffer + ' ' + interim).trim());
+          const ready = normalizeDarijaInput((finalBuffer + ' ' + interim).trim());
           finalBuffer = '';
           document.getElementById('liveTranscript').textContent = '⚡ جاري الرد...';
-          processQuery(readyPrompt, true);
+          processQuery(ready, true);
         }, 1200);
       }
     };
-
-    recognition.onerror = (e) => {
-      if (e.error === 'not-allowed') {
-        document.getElementById('voiceStatus').textContent = 'اضغط مرة واحدة على الدائرة باش تسمح للميكروفون 🎙️';
-      }
-    };
-
     recognition.onend = () => {
       document.getElementById('voiceOrb').classList.remove('listening');
-      if (handsFreeActive && !isSpeaking) {
-        setTimeout(() => { try { recognition.start(); } catch (_) {} }, 220);
-      }
+      if (handsFreeActive && !isSpeaking) setTimeout(() => { try { recognition.start(); } catch(_){} }, 220);
     };
+    if (handsFreeActive) { try { recognition.start(); } catch(_){} }
+  }
 
-    if (handsFreeActive) {
-      try { recognition.start(); } catch (_) {}
-    }
+  function toggleMicLang() {
+    micLang = micLang === 'ar-DZ' ? 'fr-FR' : 'ar-DZ';
+    localStorage.setItem('fennec_mic_lang', micLang);
+    initSpeechEngine();
   }
 
   function unlockAndToggleHandsFree() {
-    // Débloque l'audio mobile au premier clic si nécessaire
-    try { window.speechSynthesis.speak(new SpeechSynthesisUtterance('')); } catch (_) {}
+    try { window.speechSynthesis.speak(new SpeechSynthesisUtterance('')); } catch(_){}
     handsFreeActive = !handsFreeActive;
     const btn = document.getElementById('btnHandsFree');
-    const badge = document.getElementById('liveModeBadge');
     btn.classList.toggle('on', handsFreeActive);
     btn.textContent = handsFreeActive ? '🔄 Live Auto : ON' : '⏸️ Live Auto : OFF';
-    badge.textContent = handsFreeActive ? 'الوضع الصوتي المباشر (بلا ضغط): مفعل' : 'الوضع اليدوي (الميكروفون متوقف)';
-    if (handsFreeActive) {
-      try { recognition && recognition.start(); } catch (_) {}
-    } else {
-      try { recognition && recognition.stop(); } catch (_) {}
-      document.getElementById('voiceStatus').textContent = 'الميكروفون متوقف مؤقتا';
-    }
+    if (handsFreeActive) { try { recognition && recognition.start(); } catch(_){} }
+    else { try { recognition && recognition.stop(); } catch(_){} }
   }
 
   function toggleCommentatorMode() {
     commentatorMode = !commentatorMode;
     const btn = document.getElementById('btnCommentator');
     btn.classList.toggle('gold', commentatorMode);
-    btn.textContent = commentatorMode ? '🎙️ Mode Commentateur Foot : ON 🔥' : '🎙️ Mode Commentateur Foot : OFF';
+    btn.textContent = commentatorMode ? '🎙️ Commentateur Foot : ON 🔥' : '🎙️ Commentateur Foot : OFF';
   }
 
   function activateCommentatorPreset() {
     commentatorMode = true;
-    const btn = document.getElementById('btnCommentator');
-    btn.classList.add('gold');
-    btn.textContent = '🎙️ Mode Commentateur Foot : ON 🔥';
-    askPreset('علقلي بحماس معلق جزائري ناري على هدف رياض محرز التاريخي في الدقيقة 95 ضد نيجيريا في كأس إفريقيا!');
+    document.getElementById('btnCommentator').classList.add('gold');
+    askPreset('علقلي بحماس معلق جزائري ناري على هدف رياض محرز التاريخي في الدقيقة 95 ضد نيجيريا!');
   }
 
   function interruptSpeech() {
     window.speechSynthesis.cancel();
     isSpeaking = false;
     document.getElementById('voiceOrb').classList.remove('speaking');
-    if (handsFreeActive) {
-      try { recognition && recognition.start(); } catch (_) {}
-    }
+    if (handsFreeActive) { try { recognition && recognition.start(); } catch(_){} }
   }
 
   function speakDarija(text) {
     window.speechSynthesis.cancel();
-    const clean = text.replace(/[*#_`~]/g, '');
-    const utter = new SpeechSynthesisUtterance(clean);
+    const utter = new SpeechSynthesisUtterance(text.replace(/[*#_`~]/g, ''));
     utter.lang = 'ar-SA';
     utter.rate = commentatorMode ? 1.14 : 1.04;
     utter.pitch = currentPersona === 'Aoede' ? 1.08 : 0.92;
-
     utter.onstart = () => {
       isSpeaking = true;
-      try { recognition && recognition.stop(); } catch (_) {}
+      try { recognition && recognition.stop(); } catch(_){}
       document.getElementById('voiceOrb').classList.add('speaking');
-      document.getElementById('voiceStatus').textContent = 'فنك IA راهو يجاوب فيك... 🔊 (هدر باش تقاطعو)';
+      document.getElementById('voiceStatus').textContent = 'فنك IA راهو يجاوب فيك... 🔊';
     };
     utter.onend = () => {
       isSpeaking = false;
       document.getElementById('voiceOrb').classList.remove('speaking');
       document.getElementById('voiceStatus').textContent = 'راني نسمع فيك... كمل هدرتك 🎙️';
-      document.getElementById('liveTranscript').textContent = '...';
-      if (handsFreeActive) {
-        try { recognition && recognition.start(); } catch (_) {}
-      }
+      if (handsFreeActive) { try { recognition && recognition.start(); } catch(_){} }
     };
     window.speechSynthesis.speak(utter);
   }
 
-  // --- 4. ROUTEUR CLOUD : PROXY PUBLIC (0 CLÉ) OU CLÉS GEMINI DIRECTES ---
   async function processQuery(userText, spokenMode = false) {
     if (!userText) return;
     appendMessage('user', userText);
-    document.getElementById('voiceStatus').textContent = 'راني نحوس ونجاوبك في الحين... ⚡';
-
-    const proxyUrl = (localStorage.getItem('fennec_proxy_url') || DEFAULT_PROXY_URL || '').trim();
+    const proxyUrl = (localStorage.getItem('fennec_proxy_url') || DEFAULT_PROXY_URL).trim();
     const keys = (localStorage.getItem('fennec_keys') || '').split(/\n+/).map(k => k.trim()).filter(Boolean);
     const systemPrompt = buildSystemPrompt();
 
-    // Priorité 1 : Clés perso si l'utilisateur en a mis, sinon Cloudflare Worker Proxy public !
     if (!keys.length && proxyUrl) {
       try {
         const res = await fetch(proxyUrl, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ userText, systemPrompt, spokenMode, history: chatHistory.slice(-6) })
         });
         if (res.ok) {
           const data = await res.json();
           if (data.answer) {
             if (typeof data.remaining === 'number') {
-              document.getElementById('quotaBadge').textContent = `مجاني: باقي ${data.remaining} سؤال اليوم • الجزائر 360°`;
+              document.getElementById('quotaBadge').textContent = `مجاني: باقي ${data.remaining} سؤال اليوم • Fennec IA v5.0`;
             }
             pushReply(userText, data.answer, spokenMode);
             return;
           }
         }
-      } catch (e) {
-        console.warn('Proxy unreachable, checking local keys...', e);
-      }
+      } catch(_) {}
     }
 
-    // Priorité 2 : Appel direct Gemini API avec Search Grounding
     if (keys.length) {
-      const models = ['gemini-2.5-flash', 'gemini-2.0-flash'];
-      const contents = [
-        ...chatHistory.slice(-6).map(m => ({
-          role: m.role === 'bot' ? 'model' : 'user',
-          parts: [{ text: m.text }]
-        })),
-        { role: 'user', parts: [{ text: userText }] }
-      ];
-      const payload = {
-        systemInstruction: { parts: [{ text: systemPrompt }] },
-        contents,
-        tools: [{ google_search: {} }],
-        generationConfig: { temperature: 0.72, maxOutputTokens: spokenMode ? 420 : 900 }
-      };
-
       for (const key of keys) {
-        for (const model of models) {
-          try {
-            const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(key)}`, {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify(payload)
-            });
-            if (!res.ok) continue;
-            const data = await res.json();
-            const answer = data?.candidates?.[0]?.content?.parts?.map(p => p.text).filter(Boolean).join('\n');
-            if (answer) {
-              pushReply(userText, answer, spokenMode);
-              return;
-            }
-          } catch (_) {}
-        }
+        try {
+          const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(key)}`, {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              systemInstruction: { parts: [{ text: systemPrompt }] },
+              contents: [{ role: 'user', parts: [{ text: userText }] }],
+              tools: [{ google_search: {} }],
+              generationConfig: { temperature: 0.72, maxOutputTokens: spokenMode ? 420 : 900 }
+            })
+          });
+          if (!res.ok) continue;
+          const data = await res.json();
+          const ans = data?.candidates?.[0]?.content?.parts?.map(p => p.text).filter(Boolean).join('\n');
+          if (ans) { pushReply(userText, ans, spokenMode); return; }
+        } catch(_) {}
       }
     }
-
-    const setupMsg = 'أهلا خويا! باش يشتغل البحث المباشر والذكاء الاصطناعي مجانا لكل الناس، اربط رابط Cloudflare Worker في ⚙️ الإعدادات أو ضع مفتاح Gemini API مجاني.';
-    appendMessage('bot', setupMsg);
-    if (spokenMode) speakDarija(setupMsg);
+    appendMessage('bot', 'سمحلي خويا، كاين ضغط مؤقت على السيرفر. عاود جرب بعد ثواني!');
   }
 
-  function pushReply(userText, botAnswer, spokenMode) {
-    chatHistory.push({ role: 'user', text: userText }, { role: 'bot', text: botAnswer });
-    appendMessage('bot', botAnswer);
-    if (spokenMode) speakDarija(botAnswer);
-    else document.getElementById('voiceStatus').textContent = 'راني واجد 🦊';
+  function pushReply(u, b, spoken) {
+    chatHistory.push({ role: 'user', text: u }, { role: 'bot', text: b });
+    appendMessage('bot', b);
+    if (spoken) speakDarija(b);
   }
-
   function appendMessage(role, text) {
     const feed = document.getElementById('chatFeed');
     const div = document.createElement('div');
     div.className = `msg ${role}`;
-    div.innerHTML = `<div class="meta">${role === 'user' ? '👤 أنت' : (commentatorMode ? '🎙️ معلق Fennec DZ' : '🦊 Fennec IA DZ')}</div>${text.replace(/\n/g, '<br>')}`;
+    div.innerHTML = `<div class="meta">${role === 'user' ? '👤 أنت' : '🦊 Fennec IA DZ'}</div>${text.replace(/\n/g, '<br>')}`;
     feed.appendChild(div);
     feed.scrollTop = feed.scrollHeight;
   }
-
   function sendUserMessage() {
-    const input = document.getElementById('textInput');
-    const val = normalizeDarijaInput(input.value);
-    if (!val) return;
-    input.value = '';
-    processQuery(val, false);
+    const inp = document.getElementById('textInput');
+    const v = normalizeDarijaInput(inp.value);
+    if (!v) return;
+    inp.value = '';
+    processQuery(v, false);
+  }
+  function askPreset(p) { switchTab('live', document.getElementById('tabBtnLive')); processQuery(p, handsFreeActive); }
+
+  // --- 3. CANDY DZ SAGA ENGINE (8x8 GLOSSY + SPECIAL CANDIES + COMBOS + WEB AUDIO SFX) ---
+  const SAGA_ICONS = ['🍓', '🌿', '🦊', '⚽', '🫖', '🍯'];
+  const COMBO_WORDS = ['🍬 SWEET DZ!', '🔥 YA SALAM!', '⚡ DELICIOUS!', '👑 SAHIT KHOUYA!', '🇩🇿 DIVINE DZ!'];
+  let gridSize = 8, sagaBoard = [], selectedCell = null, score = 0, moves = 22, currentLevel = 1, targetScore = 600, isAnimating = false;
+  let soundEnabled = true, audioCtx = null;
+
+  function playTone(freq, dur = 0.12, type = 'sine') {
+    if (!soundEnabled) return;
+    try {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+      osc.type = type; osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+      gain.gain.setValueAtTime(0.11, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+      osc.connect(gain); gain.connect(audioCtx.destination);
+      osc.start(); osc.stop(audioCtx.currentTime + dur);
+    } catch(_) {}
   }
 
-  function askPreset(prompt) {
-    switchTab('live', document.getElementById('tabBtnLive'));
-    processQuery(prompt, handsFreeActive);
+  function toggleGameSound() {
+    soundEnabled = !soundEnabled;
+    document.getElementById('btnSound').textContent = soundEnabled ? '🔊 الصوت: ON' : '🔇 الصوت: OFF';
   }
 
-  // --- 5. CANDY DZ CRUSH + CLASSEMENT WILAYA & WHATSAPP VIRAL ---
-  const DZ_ITEMS = ['☕', '🌴', '⚽', '🦊', '🥙', '🫖'];
-  let board = [], selectedIdx = null, score = 0, moves = 20;
-  let bestScore = parseInt(localStorage.getItem('fennec_candy_best') || '0', 10);
-
-  function initCandyDZ() {
-    score = 0; moves = 20; selectedIdx = null;
+  function initCandySaga(level = 1) {
+    currentLevel = level;
+    targetScore = 600 + (level - 1) * 450;
+    moves = Math.max(16, 24 - Math.floor(level / 2));
+    score = 0; selectedCell = null; isAnimating = false;
+    document.getElementById('sagaLevel').textContent = currentLevel;
+    document.getElementById('sagaTarget').textContent = targetScore;
     document.getElementById('gameScore').textContent = score;
-    document.getElementById('bestScore').textContent = bestScore;
     document.getElementById('gameMoves').textContent = moves;
-    const savedWilaya = localStorage.getItem('fennec_wilaya');
-    if (savedWilaya) document.getElementById('wilayaSelect').value = savedWilaya;
+    updateStarBar();
 
-    board = Array.from({ length: 49 }, () => DZ_ITEMS[Math.floor(Math.random() * DZ_ITEMS.length)]);
-    resolveMatches(false);
-    renderBoard();
+    sagaBoard = Array.from({ length: gridSize * gridSize }, () => ({
+      type: Math.floor(Math.random() * 6), special: null, drop: false
+    }));
+    while (findMatchGroups().length) {
+      findMatchGroups().forEach(g => g.forEach(i => { sagaBoard[i].type = Math.floor(Math.random() * 6); }));
+    }
+    renderSagaBoard();
   }
 
-  function saveWilaya() {
-    localStorage.setItem('fennec_wilaya', document.getElementById('wilayaSelect').value);
-  }
-
-  function renderBoard() {
+  function renderSagaBoard() {
     const grid = document.getElementById('candyGrid');
     grid.innerHTML = '';
-    board.forEach((item, idx) => {
-      const cell = document.createElement('div');
-      cell.className = 'tile' + (selectedIdx === idx ? ' selected' : '');
-      cell.textContent = item;
-      cell.onclick = () => onTileClick(idx);
-      grid.appendChild(cell);
+    sagaBoard.forEach((cell, idx) => {
+      const el = document.createElement('div');
+      el.className = 'candy-cell' + (selectedCell === idx ? ' selected' : '') + (cell.drop ? ' drop' : '');
+      const gem = document.createElement('div');
+      gem.className = `gem g-${cell.type}` + (cell.special === 'H' ? ' special-h' : '') + (cell.special === 'B' ? ' special-bomb' : '');
+      gem.textContent = cell.special === 'B' ? '💥' : SAGA_ICONS[cell.type];
+      el.appendChild(gem);
+      el.onclick = () => onSagaClick(idx);
+      grid.appendChild(el);
+      cell.drop = false;
     });
   }
 
-  function onTileClick(idx) {
-    if (moves <= 0) return;
-    if (selectedIdx === null) {
-      selectedIdx = idx;
-      renderBoard();
+  function onSagaClick(idx) {
+    if (isAnimating || moves <= 0) return;
+    playTone(420, 0.06, 'triangle');
+    if (selectedCell === null) { selectedCell = idx; renderSagaBoard(); return; }
+    if (selectedCell === idx) { selectedCell = null; renderSagaBoard(); return; }
+
+    const r1 = Math.floor(selectedCell / gridSize), c1 = selectedCell % gridSize;
+    const r2 = Math.floor(idx / gridSize), c2 = idx % gridSize;
+    if (Math.abs(r1 - r2) + Math.abs(c1 - c2) !== 1) { selectedCell = idx; renderSagaBoard(); return; }
+
+    const a = selectedCell, b = idx;
+    [sagaBoard[a], sagaBoard[b]] = [sagaBoard[b], sagaBoard[a]];
+    selectedCell = null;
+
+    if (sagaBoard[a].special === 'B' || sagaBoard[b].special === 'B') {
+      const targetType = sagaBoard[a].special === 'B' ? sagaBoard[b].type : sagaBoard[a].type;
+      moves--;
+      document.getElementById('gameMoves').textContent = moves;
+      const toPop = new Set([a, b]);
+      sagaBoard.forEach((c, i) => { if (c.type === targetType) toPop.add(i); });
+      triggerPopCycle(toPop, 1);
       return;
     }
-    const r1 = Math.floor(selectedIdx / 7), c1 = selectedIdx % 7;
-    const r2 = Math.floor(idx / 7), c2 = idx % 7;
-    if (Math.abs(r1 - r2) + Math.abs(c1 - c2) === 1) {
-      [board[selectedIdx], board[idx]] = [board[idx], board[selectedIdx]];
-      if (resolveMatches(true)) {
-        moves--;
-        document.getElementById('gameMoves').textContent = moves;
-        if (score > bestScore) {
-          bestScore = score;
-          localStorage.setItem('fennec_candy_best', String(bestScore));
-          document.getElementById('bestScore').textContent = bestScore;
-        }
-        if (moves === 0) {
-          setTimeout(() => alert(`الله يبارك! جبت ${score} نقطة باسم ولاية ${document.getElementById('wilayaSelect').value} 🇩🇿🔥 بارطاجيها وتحدى صحابك!`), 150);
-        }
-      } else {
-        [board[selectedIdx], board[idx]] = [board[idx], board[selectedIdx]];
-      }
+
+    if (findMatchGroups().length) {
+      moves--;
+      document.getElementById('gameMoves').textContent = moves;
+      processSagaCascades(1);
+    } else {
+      [sagaBoard[a], sagaBoard[b]] = [sagaBoard[b], sagaBoard[a]];
+      playTone(180, 0.14, 'sawtooth');
+      renderSagaBoard();
     }
-    selectedIdx = null;
-    renderBoard();
   }
 
-  function resolveMatches(countScore) {
-    let matched = new Set();
-    for (let r = 0; r < 7; r++) {
-      for (let c = 0; c < 5; c++) {
-        const i = r * 7 + c;
-        if (board[i] && board[i] === board[i+1] && board[i] === board[i+2]) {
-          matched.add(i); matched.add(i+1); matched.add(i+2);
-        }
+  function findMatchGroups() {
+    const groups = [];
+    for (let r = 0; r < gridSize; r++) {
+      let run = [r * gridSize];
+      for (let c = 1; c < gridSize; c++) {
+        const i = r * gridSize + c;
+        if (sagaBoard[i].type === sagaBoard[run[0]].type) run.push(i);
+        else { if (run.length >= 3) groups.push(run); run = [i]; }
       }
+      if (run.length >= 3) groups.push(run);
     }
-    for (let c = 0; c < 7; c++) {
-      for (let r = 0; r < 5; r++) {
-        const i = r * 7 + c;
-        if (board[i] && board[i] === board[i+7] && board[i] === board[i+14]) {
-          matched.add(i); matched.add(i+7); matched.add(i+14);
-        }
+    for (let c = 0; c < gridSize; c++) {
+      let run = [c];
+      for (let r = 1; r < gridSize; r++) {
+        const i = r * gridSize + c;
+        if (sagaBoard[i].type === sagaBoard[run[0]].type) run.push(i);
+        else { if (run.length >= 3) groups.push(run); run = [i]; }
       }
+      if (run.length >= 3) groups.push(run);
     }
-    if (!matched.size) return false;
-    if (countScore) {
-      score += matched.size * 15;
-      document.getElementById('gameScore').textContent = score;
-    }
-    matched.forEach(i => { board[i] = DZ_ITEMS[Math.floor(Math.random() * DZ_ITEMS.length)]; });
-    resolveMatches(countScore);
-    return true;
+    return groups;
   }
 
+  function processSagaCascades(combo) {
+    const groups = findMatchGroups();
+    if (!groups.length) { isAnimating = false; renderSagaBoard(); checkSagaEnd(); return; }
+    const toPop = new Set(), spawnSpecial = [];
+    groups.forEach(g => {
+      g.forEach(i => {
+        toPop.add(i);
+        if (sagaBoard[i].special === 'H') {
+          const row = Math.floor(i / gridSize);
+          for (let cc = 0; cc < gridSize; cc++) toPop.add(row * gridSize + cc);
+        }
+      });
+      if (g.length === 4) spawnSpecial.push({ idx: g[1], type: sagaBoard[g[1]].type, special: 'H' });
+      if (g.length >= 5) spawnSpecial.push({ idx: g[2], type: sagaBoard[g[2]].type, special: 'B' });
+    });
+    triggerPopCycle(toPop, combo, spawnSpecial);
+  }
+
+  function triggerPopCycle(toPop, combo, spawnSpecial = []) {
+    isAnimating = true;
+    const cells = document.querySelectorAll('.candy-cell');
+    toPop.forEach(i => cells[i] && cells[i].classList.add('pop'));
+    playTone(520 + combo * 110, 0.14, 'sine');
+
+    score += toPop.size * 25 * combo;
+    document.getElementById('gameScore').textContent = score;
+    updateStarBar();
+    if (combo >= 2 || toPop.size >= 4) showComboBanner(COMBO_WORDS[Math.min(combo - 1, COMBO_WORDS.length - 1)]);
+
+    setTimeout(() => {
+      toPop.forEach(i => { sagaBoard[i] = null; });
+      spawnSpecial.forEach(sp => { sagaBoard[sp.idx] = { type: sp.type, special: sp.special, drop: false }; });
+
+      for (let c = 0; c < gridSize; c++) {
+        let writeRow = gridSize - 1;
+        for (let r = gridSize - 1; r >= 0; r--) {
+          const idx = r * gridSize + c;
+          if (sagaBoard[idx] !== null) {
+            sagaBoard[writeRow * gridSize + c] = sagaBoard[idx];
+            if (writeRow !== r) sagaBoard[writeRow * gridSize + c].drop = true;
+            writeRow--;
+          }
+        }
+        for (let r = writeRow; r >= 0; r--) {
+          sagaBoard[r * gridSize + c] = { type: Math.floor(Math.random() * 6), special: null, drop: true };
+        }
+      }
+      renderSagaBoard();
+      setTimeout(() => processSagaCascades(combo + 1), 240);
+    }, 240);
+  }
+
+  function updateStarBar() {
+    const pct = Math.min(100, Math.round((score / targetScore) * 100));
+    document.getElementById('starFill').style.width = pct + '%';
+    document.getElementById('st1').classList.toggle('lit', pct >= 35);
+    document.getElementById('st2').classList.toggle('lit', pct >= 70);
+    document.getElementById('st3').classList.toggle('lit', pct >= 100);
+  }
+
+  function showComboBanner(text) {
+    const b = document.getElementById('comboBanner');
+    b.textContent = text;
+    b.classList.add('show');
+    setTimeout(() => b.classList.remove('show'), 750);
+  }
+
+  function checkSagaEnd() {
+    if (score >= targetScore) {
+      playTone(880, 0.35, 'triangle');
+      setTimeout(() => {
+        if (confirm(`🏆 مبروك! ربحت المستوى ${currentLevel} بـ ${score} نقطة ⭐⭐⭐\nتروح للمستوى ${currentLevel + 1}؟`)) {
+          initCandySaga(currentLevel + 1);
+        }
+      }, 250);
+    } else if (moves <= 0) {
+      setTimeout(() => {
+        if (confirm(`كملو الحركات بـ ${score} نقطة! تعاود المستوى ${currentLevel}؟`)) initCandySaga(currentLevel);
+      }, 250);
+    }
+  }
+
+  function saveWilaya() { localStorage.setItem('fennec_wilaya', document.getElementById('wilayaSelect').value); }
   function shareCandyWhatsApp() {
-    const wilaya = document.getElementById('wilayaSelect').value;
-    const pts = Math.max(score, bestScore);
-    const text = `🇩🇿🦊 جبت ${pts} نقطة في لعبة Candy DZ Crush باسم ولاية (${wilaya}) على تطبيق الذكاء الاصطناعي الجزائري Fennec IA! شكون يقدر يفوتني؟ جربوه هنا: ${window.location.href}`;
+    const w = document.getElementById('wilayaSelect').value;
+    const text = `🍬🇩🇿 وصلت للمستوى ${currentLevel} وجبت ${score} نقطة في Candy DZ Saga باسم ولاية (${w}) على Fennec IA! تحداني هنا: ${window.location.href}`;
     window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
   }
 
-  // --- 6. QUIZ CULTUREL & FOOT DZ ENRICHI ---
+  // --- 4. QUIZ ---
   const QUIZ_BANK = [
     { q: 'في أي سنة اندلعت الثورة التحريرية الجزائرية الكبرى؟', opts: ['1954', '1962', '1945'], a: 0 },
-    { q: 'شحال عدد ولايات الجزائر رسميا؟', opts: ['48 ولاية', '58 ولاية', '62 ولاية'], a: 1 },
-    { q: 'من سجل هدف الفوز التاريخي للجزائر ضد ألمانيا (2-1) في مونديال 1982 بعد رابح ماجر؟', opts: ['لخضر بلومي', 'جمال مناد', 'صالح عصاد'], a: 0 },
-    { q: 'ما هو النادي الجزائري الملقب بـ "العميد" والذي تأسس سنة 1921؟', opts: ['مولودية الجزائر (MCA)', 'شبيبة القبائل (JSK)', 'اتحاد العاصمة (USMA)'], a: 0 },
-    { q: 'أين انعقد مؤتمر الصومام التاريخي في 20 أوت 1956؟', opts: ['إفري أوزلاقن (بجاية)', 'الأوراس (باتنة)', 'القصبة (الجزائر)'], a: 0 },
-    { q: 'ما هو النادي الجزائري الأكثر تتويجا بالألقاب الإفريقية عبر التاريخ؟', opts: ['شبيبة القبائل (JSK)', 'وفاق سطيف (ESS)', 'شباب بلوزداد (CRB)'], a: 0 },
-    { q: 'من هو بطل هدف أم درمان الشهير الذي أهل الخضر لمونديال 2010؟', opts: ['عنتر يحيى', 'كريم زياني', 'رفيق حليش'], a: 0 },
-    { q: 'بماذا تلقب مدينة قسنطينة العريقة؟', opts: ['مدينة الجسور المعلقة', 'الباهية', 'عاصمة الهضاب'], a: 0 },
-    { q: 'في أي سنة توج اتحاد العاصمة (USMA) بكأس الكونفدرالية والسوبر الإفريقي؟', opts: ['2023', '2019', '2021'], a: 0 },
-    { q: 'ما اسم الحلوى التقليدية الجزائرية المشهورة في سهرات رمضان مع الشاي؟', opts: ['قلب اللوز', 'الكنافة النابلسية', 'البسبوسة المصرية'], a: 0 }
+    { q: 'من سجل هدف الفوز التاريخي للجزائر ضد ألمانيا (2-1) في مونديال 1982؟', opts: ['لخضر بلومي', 'جمال مناد', 'صالح عصاد'], a: 0 },
+    { q: 'ما هو النادي الجزائري الملقب بـ "العميد"؟', opts: ['مولودية الجزائر (MCA)', 'شبيبة القبائل (JSK)', 'اتحاد العاصمة (USMA)'], a: 0 },
+    { q: 'أين انعقد مؤتمر الصومام التاريخي؟', opts: ['إفري أوزلاقن (بجاية)', 'الأوراس', 'القصبة'], a: 0 },
+    { q: 'من هو بطل هدف أم درمان الشهير الذي أهل الخضر لمونديال 2010؟', opts: ['عنتر يحيى', 'كريم زياني', 'رفيق حليش'], a: 0 }
   ];
   let quizIdx = 0, quizStreak = 0;
-
   function nextQuiz() {
-    const item = QUIZ_BANK[quizIdx % QUIZ_BANK.length];
-    quizIdx++;
-    renderQuizItem(item);
-  }
-
-  function renderQuizItem(item) {
+    const item = QUIZ_BANK[quizIdx++ % QUIZ_BANK.length];
     document.getElementById('quizQuestion').textContent = item.q;
     const box = document.getElementById('quizOptions');
     box.innerHTML = '';
     item.opts.forEach((opt, i) => {
       const btn = document.createElement('button');
-      btn.className = 'icon-btn';
-      btn.style.padding = '12px';
-      btn.textContent = opt;
+      btn.className = 'btn-glass'; btn.style.padding = '12px'; btn.textContent = opt;
       btn.onclick = () => {
-        if (i === item.a) {
-          quizStreak++;
-          document.getElementById('quizStreak').textContent = `${quizStreak} 🔥`;
-          btn.style.background = '#10B981'; btn.style.color = '#03110B';
-          btn.textContent = '✅ صحيت! إجابة صحيحة';
-        } else {
-          quizStreak = 0;
-          document.getElementById('quizStreak').textContent = '0 🔥';
-          btn.style.background = '#EF4444';
-          btn.textContent = '❌ غالطة، عاود جرب!';
-        }
+        if (i === item.a) { quizStreak++; btn.style.background = '#10B981'; btn.style.color = '#03110B'; btn.textContent = '✅ صحيت!'; }
+        else { quizStreak = 0; btn.style.background = '#EF4444'; btn.textContent = '❌ غالطة!'; }
+        document.getElementById('quizStreak').textContent = `${quizStreak} 🔥`;
       };
       box.appendChild(btn);
     });
   }
-
-  function generateLiveAIQuiz() {
-    askPreset('اعطيني سؤال تحدي ثقافي أو كروي جزائري صعيب شوية مع 3 اختيارات بالدارجة وما تعطينيش الجواب حتى نجاوبك!');
-  }
-
+  function generateLiveAIQuiz() { askPreset('اعطيني سؤال تحدي ثقافي أو كروي جزائري صعيب شوية مع 3 اختيارات بالدارجة وما تعطينيش الجواب!'); }
   function shareQuizWhatsApp() {
-    const text = `🏆🇩🇿 راني داير سلسلة ${quizStreak} إجابات صحيحة متتالية في تحدي الثقافة والبالون الجزائري على Fennec IA! أرواح تختبر معلوماتك: ${window.location.href}`;
-    window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
+    window.open(`https://wa.me/?text=${encodeURIComponent('🏆🇩🇿 راني داير ' + quizStreak + ' إجابات صحيحة متتالية في Fennec IA! جرب هنا: ' + window.location.href)}`, '_blank');
   }
 
-  // --- 7. NAVIGATION, SETTINGS & PWA SERVICE WORKER ---
+  // --- 5. NAV & SETTINGS ---
   function switchTab(id, btn) {
     document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
     document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
     document.getElementById('tab-' + id).classList.add('active');
     if (btn) btn.classList.add('active');
   }
-
   function togglePersona() {
     currentPersona = currentPersona === 'Aoede' ? 'Puck' : 'Aoede';
     localStorage.setItem('fennec_persona', currentPersona);
     document.getElementById('btnPersona').textContent = currentPersona === 'Aoede' ? '👩 Voix : Femme DZ' : '👨 Voix : Homme DZ';
     document.getElementById('personaAvatar').src = currentPersona === 'Aoede' ? './avatar-femme-dz.jpg' : './avatar-homme-dz.jpg';
   }
-
   function openSettings() {
     document.getElementById('proxyUrlInput').value = localStorage.getItem('fennec_proxy_url') || DEFAULT_PROXY_URL;
     document.getElementById('apiKeysInput').value = localStorage.getItem('fennec_keys') || '';
@@ -854,27 +982,14 @@
   }
 
   let deferredPrompt = null;
-  window.addEventListener('beforeinstallprompt', (e) => {
-    e.preventDefault();
-    deferredPrompt = e;
-    document.getElementById('installBtn').style.display = 'inline-block';
-  });
-  async function installPWA() {
-    if (!deferredPrompt) return;
-    deferredPrompt.prompt();
-    await deferredPrompt.userChoice;
-    deferredPrompt = null;
-    document.getElementById('installBtn').style.display = 'none';
-  }
-
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./sw.js').catch(() => {});
-    });
-  }
+  window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); deferredPrompt = e; document.getElementById('installBtn').style.display = 'inline-block'; });
+  async function installPWA() { if (!deferredPrompt) return; deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; }
+  if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
 
   window.addEventListener('DOMContentLoaded', () => {
-    initCandyDZ();
+    const sw = localStorage.getItem('fennec_wilaya');
+    if (sw) document.getElementById('wilayaSelect').value = sw;
+    initCandySaga(1);
     nextQuiz();
     initSpeechEngine();
   });
