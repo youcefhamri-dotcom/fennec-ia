@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fennec-ia-turbo-v3.1';
+const CACHE_NAME = 'fennec-ia-turbo-v3.2';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -28,7 +28,6 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
 
-  // Exclusion stricte : API IA directes, Cloudflare Worker Proxy & Webhooks n8n
   if (
     url.hostname.includes('googleapis.com') ||
     url.hostname.includes('workers.dev') ||
@@ -40,7 +39,6 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Assets visuels & polices Cairo / Jakarta : Cache-First instantané + revalidation silencieuse
   if (
     url.pathname.endsWith('.jpg') ||
     url.pathname.endsWith('.png') ||
@@ -62,7 +60,6 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Navigation HTML & PWA (Candy DZ + Quiz jouables 100% hors-ligne sur mobile DZ)
   event.respondWith(
     caches.open(CACHE_NAME).then(async (cache) => {
       const cached = await cache.match(req);
